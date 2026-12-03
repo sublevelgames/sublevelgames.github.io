@@ -182,6 +182,11 @@
   background-color: #1428A0;
 }
 
+.zokogames-platform {
+  background-color: #FF8432;
+  color: #212529;
+}
+
 // 플랫폼 배지 색상 (포스트 페이지용)
 .platform-badge {
   color: white !important;
@@ -288,4 +293,9 @@
 
 .galaxystore-badge {
   background-color: #1428A0 !important;
+}
+
+.zokogames-badge {
+  background-color: #FF8432 !important;
+  color: #212529 !important;
 }
