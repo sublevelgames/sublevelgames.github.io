@@ -7,6 +7,8 @@ excerpt: Stop frogs from reaching the walkway by removing lily pads.
 links:
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.frog" }
   - { platform: toss, url: "https://minion.toss.im/ZX3JJR3a" }
+  - { platform: playgama, url: "https://playgama.com/game/frog-puzzle" }
+  - { platform: getjar, url: "https://getjar.com/games/puzzle/frog-puzzle-save-the-froglets" }
   - { platform: itchio, url: "https://sublevelgames.itch.io/frog-puzzle" }
   - { platform: gamepix, url: "https://www.gamepix.com/play/frog-puzzle" }
 tags: ["📱Mobile", "🌐Web", "🧩Puzzle", "🗺️Pathfinding", "🛡️Defense"]
