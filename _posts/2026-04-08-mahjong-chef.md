@@ -10,6 +10,7 @@ links:
   - { platform: galaxystore, url: "https://galaxystore.samsung.com/detail/com.sublevelgames.mahjongchef" }
   - { platform: playgama, url: "https://playgama.com/game/mahjong-chef?clid=p_a9f58a80-a7d9-448a-9f29-ea6c123ff83b" }
   - { platform: getjar, url: "https://getjar.com/games/puzzle/mahjong-chef" }
+  - { platform: jogos, url: "https://www.jogos.com/en/game/mahjong-chef/" }
   - { platform: onestore, url: "https://m.onestore.co.kr/v2/ko-kr/app/0001005261" }
   - { platform: toss, url: "https://minion.toss.im/DvWy6s44" }
   - { platform: y8, url: "https://y8.com/games/mahjong_chef" }

@@ -10,6 +10,7 @@ links:
   - { platform: toss, url: "https://minion.toss.im/ZkgRXZo2" }
   - { platform: playgama, url: "https://playgama.com/game/word-sudoku?clid=p_a9f58a80-a7d9-448a-9f29-ea6c123ff83b" }
   - { platform: getjar, url: "https://getjar.com/games/puzzle/word-sudoku" }
+  - { platform: zokogames, url: "https://www.zokogames.com/game/word-sudoku" }
 tags: ["📱Mobile", "🌐Web", "🧩Puzzle", "🔢Sudoku", "🔤Word"]
 colors: ["danger", "primary", "info", "info", "info"]
 comments: false
