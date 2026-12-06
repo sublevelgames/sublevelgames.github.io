@@ -30,6 +30,7 @@ These third parties may have access to your personal information but only to per
 - **GameAnalytics** — gameplay analytics. [Privacy policy](https://gameanalytics.com/privacy/)
 - **Google AdMob** — advertising. Collects advertising identifiers, IP address, app interactions, and diagnostic information. [Privacy policy](https://policies.google.com/privacy) · [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites)
 - **Firebase (Authentication, Cloud Firestore)** — anonymous sign-in, cloud saves, and leaderboards. [Privacy and security in Firebase](https://firebase.google.com/support/privacy)
+- **Google Sign-In** (optional, Android apps only) — lets you link a Google account so your progress follows you to a new device. We receive your Google account's email address and a sign-in identifier through Firebase Authentication; we do not use them for anything else. You can log out of it in the game at any time, and request deletion of the account from inside the game or on our [Contact page](/contact/).
 - **Google Play Billing** — in-app purchases. Payment details are handled by Google and never reach our servers. [Privacy policy](https://policies.google.com/privacy)
 
 Please refer to their respective privacy policies for more details.
@@ -75,4 +76,4 @@ If you have any questions or concerns about this Privacy Policy or our practices
 
 ---
 
-*Last updated: September 15, 2026*
+*Last updated: December 7, 2026*
