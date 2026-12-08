@@ -6,6 +6,7 @@ image: /images/big-button-drift.png
 excerpt: One big button. Hold to drift, let go to boost.
 links:
   - { platform: itchio, url: "https://sublevelgames.itch.io/big-button-drift" }
+  - { platform: gamepix, url: "https://www.gamepix.com/play/big-button-drift" }
 tags: ["📱Mobile", "🌐Web", "⏱️Jam", "🏎️Racing", "🕹️Arcade", ]
 colors: ["danger", "primary", "warning", "info", "info"]
 comments: false
