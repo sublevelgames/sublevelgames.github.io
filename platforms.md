@@ -19,7 +19,7 @@ redirect_from: /publishers/
     {% if hit %}{% assign post_count = post_count | plus: 1 %}{% endif %}
   {% endfor %}
   
-  {% assign platform_info = platform | append: "#" | append: platform_without_emoji | append: "#" | append: post_count | append: "#" | append: platform_page.url %}
+  {% assign platform_info = platform | append: "#" | append: platform_without_emoji | append: "#" | append: post_count | append: "#" | append: platform_page.url | append: "#" | append: platform_page.key %}
   {% assign platform_data = platform_data | push: platform_info %}
 {% endfor %}
 
@@ -47,7 +47,8 @@ redirect_from: /publishers/
     
     {% if count == current_count %}
       <a href="{{ parts[3] | relative_url }}" class="platform-card">
-        <div class="platform-name {{ platform_slug }}-platform">{{ platform }}</div>
+        {% assign pd = site.data.platforms[parts[4]] %}
+        <div class="platform-name {{ platform_slug }}-platform">{% if pd.img %}{% include platform-icon.html pd=pd %}{{ platform_without_emoji | remove: "️" }}{% else %}{{ platform }}{% endif %}</div>
         <div class="platform-count">{{ count }}</div>
       </a>
     {% endif %}

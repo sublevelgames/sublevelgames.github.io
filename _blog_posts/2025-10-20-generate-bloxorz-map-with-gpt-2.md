@@ -3,7 +3,7 @@ layout: blog_post
 title: "✨Generating Bloxorz Game Levels with GPT-2"
 image: /images/generating_bloxorz_gpt2.png
 excerpt: "Exploring how GPT-2, a 2019 language model, can generate Bloxorz puzzle levels through text-based map representation. This post examines the limitations of traditional search-based puzzle generation and introduces LLM-based procedural content generation as an alternative approach for indie game developers facing content production bottlenecks."
-tags: ["🎮Game", "🧩Puzzle", "🤖Algorithm", "🎲PCG", "💻Game Dev"]
+tags: ["🎮Game", "🧩Puzzle", "🤖Algorithm", "🌱PCG", "💻Game Dev"]
 colors: ["info", "info", "info", "info", "info"]
 id: generating-bloxorz-gpt2
 comments: true

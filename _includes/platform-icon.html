@@ -1,0 +1,4 @@
+{% comment %}
+  플랫폼 아이콘. 사용: {% include platform-icon.html pd=pd %}  (pd = site.data.platforms의 항목)
+  - img가 있으면 로고 이미지를 글자 크기(1em)로, 없으면 icon 이모지를 표시한다.
+{% endcomment %}{% if include.pd.img %}<img class="t-icon" src="{{ include.pd.img | relative_url }}" alt="" aria-hidden="true">{% else %}{{ include.pd.icon }}{% endif %}

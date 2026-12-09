@@ -35,7 +35,7 @@
        data-platform="{{ e[0] }}" data-kind="{{ pd.kind }}" data-os="{{ pd.os }}"{% if pd.main == false %} data-main="false"{% endif %}
        style="--pc:{{ pd.color }};--pt:{{ pd.text | default: '#fff' }}">
       <span class="play-cta">{% if pd.kind == 'web' %}&#9654; Play on{% elsif pd.kind == 'store' %}Get it on{% else %}Open in{% endif %}</span>
-      <span class="play-name"><span class="play-icon">{{ pd.icon }}</span>{{ pd.name }}{% if l.note %} <em>({{ l.note }})</em>{% endif %}</span>
+      <span class="play-name"><span class="play-icon">{% include platform-icon.html pd=pd %}</span>{{ pd.name }}{% if l.note %} <em>({{ l.note }})</em>{% endif %}</span>
     </a>
         {% if pass == 1 and include.placement != 'card' and p.links.size > 1 %}<span class="play-more">Also available on</span>{% endif %}
       {% endif %}

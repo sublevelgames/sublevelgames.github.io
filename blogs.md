@@ -104,11 +104,11 @@ permalink: /blogs/
             {% endfor %}
           </ul>
 
-          <h3>📊 Data Analysis</h3>
+          <h3>🗃️ Data Analysis</h3>
           <ul>
             {% for post in blog_posts reversed %}
             {% unless post.hidden %}
-              {% if post.tags contains "📊Data" %}
+              {% if post.tags contains "🗃️Data" %}
                 <li>
                   <a href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
                   {% if post.id %}
