@@ -12,7 +12,7 @@ We have created many puzzle games based on our diverse experience with PCG, and 
 
 You can find our games on various platforms, including mobile, web, Steam, and app-in-app.
 
-Are you looking for collaboration or advice? [Contact us](mailto:sublevelgames@gmail.com) now!
+Are you looking for collaboration or advice? [Contact us](mailto:contact@sublevelgames.com) now!
 
 We hope you have a wonderful day.
 

@@ -71,7 +71,7 @@ We may update this Privacy Policy from time to time. Any changes will be posted 
 
 If you have any questions or concerns about this Privacy Policy or our practices, please contact us at:
 
-- **Email**: sublevelgames@gmail.com
+- **Email**: contact@sublevelgames.com, sublevelgames@gmail.com
 - **Data deletion requests**: see the [Contact page](/contact/)
 
 ---

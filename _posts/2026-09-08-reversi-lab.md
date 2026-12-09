@@ -1,6 +1,7 @@
 ---
 layout: post
-title: "☯Reversi Lab"
+title: "Reversi Lab"
+icon: reversi-lab
 categories: game
 image: /images/reversi-lab.png
 excerpt: what happens if you change one rule?

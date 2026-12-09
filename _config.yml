@@ -7,7 +7,7 @@
 
 # Site settings
 title: 🕹️sublevelgames
-email: sublevelgames@gmail.com
+email: contact@sublevelgames.com
 description: > # this means to ignore newlines until "baseurl:"
   Sublevelgames is a game studio that offers a range of casual games.
   
@@ -44,7 +44,7 @@ facebook:
 quora: 
 twitter: 
 github: "https://github.com/sublevelgames"
-email: sublevelgames@gmail.com
+email: contact@sublevelgames.com
 
 #facebook like box
 fb-like-box: 

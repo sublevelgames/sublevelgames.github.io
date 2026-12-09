@@ -10,7 +10,7 @@ permalink: /contact/
 
 ### How to request deletion
 
-1. Send an email to **sublevelgames@gmail.com**
+1. Send an email to **contact@sublevelgames.com** (or sublevelgames@gmail.com)
 2. Subject: **Magic Tower Data Deletion Request**
 3. Include your in-game **nickname** and the **flag** you selected, so we can find your record.
    If you also remember your best floor in The Descent, please add it — it helps us match the right account.
@@ -40,7 +40,7 @@ Deleting data on our servers does not remove the game's local save on your devic
 
 In the app, **Settings → Google account → Request account deletion** opens this page.
 
-1. Send an email to **sublevelgames@gmail.com**
+1. Send an email to **contact@sublevelgames.com** (or sublevelgames@gmail.com)
 2. Subject: **Janggi 9 Dan Data Deletion Request**
 3. Include the **ID** shown at the bottom of the Settings window (for example `ID abc123…`), or your in-game **name**.
    If you linked a Google account, you can send the request from that Google email address instead.
@@ -64,7 +64,7 @@ Deleting data on our servers does not remove the game's local save on your devic
 
 게임의 **설정 → 구글 계정 → 계정 삭제 요청**을 누르면 이 페이지가 열립니다.
 
-1. **sublevelgames@gmail.com** 으로 메일을 보내 주세요.
+1. **contact@sublevelgames.com** (또는 sublevelgames@gmail.com)으로 메일을 보내 주세요.
 2. 제목: **장기 9단 계정 삭제 요청**
 3. 설정 창 맨 아래의 **ID**(예: `ID abc123…`) 또는 게임 안 **이름**을 적어 주세요. 구글 계정을 연결했다면 그 구글 메일 주소로 보내 주셔도 됩니다.
 
@@ -77,7 +77,7 @@ Deleting data on our servers does not remove the game's local save on your devic
 ### Account Deletion Request
 To delete your Line Sudoku account and all associated data, please email us at:
 
-**Email**: sublevelgames@gmail.com  
+**Email**: contact@sublevelgames.com (or sublevelgames@gmail.com)  
 **Subject**: Line Sudoku Account Deletion Request
 
 Please include the following information:
@@ -91,14 +91,14 @@ We will process your request within 7 business days and confirm deletion via ema
 ### General Support
 For bug reports, feature requests, or other inquiries:
 
-**Email**: sublevelgames@gmail.com
+**Email**: contact@sublevelgames.com (or sublevelgames@gmail.com)
 
 ---
 
 ### Data Privacy
 For questions about data collection and privacy:
 - See our Privacy Policy
-- Email: sublevelgames@gmail.com
+- Email: contact@sublevelgames.com (or sublevelgames@gmail.com)
 
 ---
 

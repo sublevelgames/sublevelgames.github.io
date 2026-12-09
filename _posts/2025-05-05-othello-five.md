@@ -1,6 +1,7 @@
 ---
 layout: post
-title: "⚫️Othello Five"
+title: "Othello Five"
+icon: othello-five
 categories: game
 image: /images/othello-five.png
 excerpt: Classic Othello + Five-in-a-row!

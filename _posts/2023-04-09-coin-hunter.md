@@ -1,6 +1,7 @@
 ---
 layout: post
-title: 🟡Coin Hunter
+title: Coin Hunter
+icon: coin
 categories: game
 image: /images/coin-hunter.png
 excerpt: Coin Hunter is an idle game where you can upgrade robots and boards to collect more coins.

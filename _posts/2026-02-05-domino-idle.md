@@ -1,6 +1,7 @@
 ---
 layout: post
-title: "🁅Domino Idle"
+title: "Domino Idle"
+icon: domino
 categories: game
 image: /images/domino-idle.png
 excerpt: Place dominoes, knock them down, earn coins.

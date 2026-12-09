@@ -6,7 +6,7 @@
   </a>
   <div class="featured-hero-info">
     <span class="featured-ribbon">&#9733; FEATURED</span>
-    <h1 class="featured-title"><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h1>
+    <h1 class="featured-title"><a href="{{ p.url | relative_url }}">{% include title-icon.html p=p %}{{ p.title }}</a></h1>
     <p class="featured-pitch">{{ p.pitch | default: p.excerpt | strip_html | strip_newlines }}</p>
     {% if p.tags %}
     <div class="game-card-tags">

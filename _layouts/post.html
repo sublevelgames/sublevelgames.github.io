@@ -13,7 +13,7 @@ layout: default
         {% for tag in page.tags %}{% assign tag_text = tag | slice: 1, tag.size %}<a href="{{ site.baseurl }}/tags/{{ tag_text | slugify }}/" class="tag-link"><span class="badge badge-{{ page.colors[forloop.index0] }}">{{ tag }}</span></a> {% endfor %}
       </div>
       {% endif %}
-      <h1 class="post-title" itemprop="name">{{ page.title }}</h1>
+      <h1 class="post-title" itemprop="name">{% include title-icon.html p=page %}{{ page.title }}</h1>
       <p class="game-pitch" itemprop="description">{{ page.pitch | default: page.excerpt | strip_html | strip_newlines }}</p>
       {% include play-buttons.html post=page placement="detail" %}
       <p class="post-meta mt-3 mb-0"><small>Released <time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: "%b %-d, %Y" }}</time> &middot; by <span itemprop="author">sublevelgames</span></small></p>
@@ -77,10 +77,10 @@ layout: default
     <nav aria-label="">
       <ul class="pagination">
         {% if page.next.url %}
-        <li class="page-item"><a class="page-link" href="{{ page.next.url | relative_url }}">&laquo; {{ page.next.title }}</a></li>
+        <li class="page-item"><a class="page-link" href="{{ page.next.url | relative_url }}">&laquo; {% include title-icon.html p=page.next %}{{ page.next.title }}</a></li>
         {% endif %}
         {% if page.previous.url %}
-        <li class="page-item"><a class="page-link" href="{{ page.previous.url | relative_url }}">{{ page.previous.title }} &raquo;</a></li>
+        <li class="page-item"><a class="page-link" href="{{ page.previous.url | relative_url }}">{% include title-icon.html p=page.previous %}{{ page.previous.title }} &raquo;</a></li>
         {% endif %}
       </ul>
     </nav>

@@ -1,6 +1,7 @@
 ---
 layout: post
-title: "🔼Find the Set"
+title: "Find the Set"
+icon: find-the-set
 categories: game
 image: /images/find-the-set.png
 excerpt: Match three cards by matching or having all different attributes.

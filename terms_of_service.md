@@ -81,7 +81,7 @@
 ## 19. 연락처 정보
 
 본 약관에 대한 문의사항은 다음으로 연락주시기 바랍니다:
-- 이메일: sublevelgames@gmail.com
+- 이메일: contact@sublevelgames.com, sublevelgames@gmail.com
 - 웹사이트: https://sublevelgames.com
 - 데이터 삭제 요청: [연락처 페이지](/contact/)
 
@@ -174,7 +174,7 @@ These Terms are governed by the laws of the Republic of Korea, without affecting
 ## 19. Contact Information
 
 For questions about these Terms, please contact us:
-- Email: sublevelgames@gmail.com
+- Email: contact@sublevelgames.com, sublevelgames@gmail.com
 - Website: https://sublevelgames.com
 - Data deletion requests: see our [Contact page](/contact/)
 

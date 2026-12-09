@@ -65,6 +65,6 @@ your name, email address, or payment details. See our
 
 ### 7. Contact
 
-Questions about the pre-registration reward: **sublevelgames@gmail.com**
+Questions about the pre-registration reward: **contact@sublevelgames.com** (or sublevelgames@gmail.com)
 
 This offer is made by Sublevel Games and is not sponsored or administered by Google.

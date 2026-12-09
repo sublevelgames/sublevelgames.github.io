@@ -1,6 +1,7 @@
 ---
 layout: post
-title: "🫧Marble Derby"
+title: "Marble Derby"
+icon: marble
 categories: game
 image: /images/marble-derby.png
 excerpt: A candy-glass marble race where perfect timing is pure speed.

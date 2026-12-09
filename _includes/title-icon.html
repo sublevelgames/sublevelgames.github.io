@@ -1,0 +1,5 @@
+{% comment %}
+  게임 제목 앞 아이콘. 사용: {% include title-icon.html p=post %}
+  - front matter의 icon 값(예: janggi-cho)이 있으면 /images/icons/<icon>.svg 를 글자 크기(1em)로 표시한다.
+  - icon이 없는 포스트는 기존처럼 제목 안의 이모지를 그대로 쓴다.
+{% endcomment %}{% if include.p.icon %}<img class="t-icon" src="{{ '/images/icons/' | append: include.p.icon | append: '.svg' | relative_url }}" alt="" aria-hidden="true">{% endif %}

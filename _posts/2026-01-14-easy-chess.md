@@ -1,6 +1,7 @@
 ---
 layout: post
-title: "♔Easy Chess"
+title: "Easy Chess"
+icon: chess-king
 categories: game
 image: /images/easy-chess.png
 excerpt: You move multiple times.

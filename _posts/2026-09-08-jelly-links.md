@@ -1,6 +1,7 @@
 ---
 layout: post
-title: "🍡Jelly Links"
+title: "Jelly Links"
+icon: jelly
 categories: game
 image: /images/jelly-links.png
 excerpt: sudoku + stream 

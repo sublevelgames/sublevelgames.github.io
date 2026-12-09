@@ -1,6 +1,7 @@
 ---
 layout: post
-title: 🧊Mindcraft
+title: Mindcraft
+icon: mindcraft
 categories: game
 image: /images/mindcraft.jpg
 excerpt: Do you like Bloxorz? We have more gimmicks and blocks.

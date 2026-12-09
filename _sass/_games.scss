@@ -194,3 +194,12 @@
 @media (max-width: 767.98px) {
   .game-page { padding-bottom: 72px; } // 하단 고정 버튼에 가리지 않도록
 }
+
+/* 게임 제목 앞 SVG 아이콘 (front matter icon) — 이모지와 같은 1em 크기 */
+.t-icon {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+  margin-right: 0.1em;
+}

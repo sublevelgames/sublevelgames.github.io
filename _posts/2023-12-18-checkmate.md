@@ -1,6 +1,7 @@
 ---
 layout: post
-title: "♞Checkmate"
+title: "Checkmate"
+icon: chess-knight
 categories: game
 image: /images/checkmate.png
 excerpt: Checkmate, a strategic chess-inspired game featuring 500 unique maps and 24 challenging achievements.
