@@ -53,12 +53,20 @@ We process requests within **7 business days** and confirm by email.
 |---|---|---|
 | Name, rank, stars, face, frame, icon, platform | Hall of Fame profile | **Deleted** |
 | Cloud save (progress, coins, cosmetics, records) | Cloud save | **Deleted** |
+| Deep analysis backups (game records and analysis you unlocked with tickets, app only) | Cloud save | **Deleted** |
 | Daily activity record (version, language, play counts) | Server | **Deleted** |
+| Notification token | Server | **Deleted** |
+| First-win records per opponent | Server | **Deleted** (the total counts stay) |
+| Letter games you posted that nobody accepted | Server | **Deleted** |
+| Letter games with another player (in progress or finished) | Server | **Your name and face are removed**; the moves stay because the game is also the other player's record |
+| Purchase records (order number, product, price) | Server | **Kept for 5 years** as required by Korean e-commerce law, with the link to your account removed |
 | Sign-in identifier (anonymous, and the linked Google account if any) | Authentication | **Deleted** |
 | Daily totals (number of players, ads shown, first wins per opponent) | Server statistics | Kept — these are counts with no link to you |
 | Advertising and analytics events (AdMob, GameAnalytics) | Third-party services | Not linked to your name. Reset or delete your Android advertising ID in **Settings → Privacy → Ads** to stop further association. |
 
 Deleting data on our servers does not remove the game's local save on your device. Uninstall the app, or use **Log out** in **Settings → Google account**, to clear it.
+
+On the web versions (Playgama and others), the portal may keep its own copy of your progress in its player storage. That copy is held by the portal; delete it through your account there.
 
 ### 한국어 안내
 
@@ -68,7 +76,12 @@ Deleting data on our servers does not remove the game's local save on your devic
 2. 제목: **장기 9단 계정 삭제 요청**
 3. 설정 창 맨 아래의 **ID**(예: `ID abc123…`) 또는 게임 안 **이름**을 적어 주세요. 구글 계정을 연결했다면 그 구글 메일 주소로 보내 주셔도 됩니다.
 
-영업일 기준 **7일 안에** 처리하고 메일로 알려 드립니다. 명예의 전당 프로필, 클라우드 세이브(진행·엽전·꾸미기·기록), 접속 기록, 로그인 계정(익명 + 연결한 구글 계정)이 지워집니다. 사람을 알아볼 수 없는 집계(하루 접속자 수 등)는 남습니다. 기기에 남은 진행은 앱을 지우거나 **설정 → 구글 계정 → 로그아웃**으로 지울 수 있습니다.
+영업일 기준 **7일 안에** 처리하고 메일로 알려 드립니다.
+
+- **지워지는 것**: 명예의 전당 프로필, 클라우드 세이브(진행·엽전·꾸미기·기록), 분석권으로 연 정밀 분석 백업(앱), 접속 기록, 알림 토큰, 사범별 처음 이긴 기록, 아무도 받지 않은 내 편지 도전장, 로그인 계정(익명 + 연결한 구글 계정)
+- **이름만 지워지는 것**: 상대와 둔 편지 대국. 상대의 기록이기도 해서 수는 남고 내 이름과 얼굴만 지워집니다.
+- **남는 것**: 결제 기록(주문번호·상품·금액)은 전자상거래법에 따라 5년 보관하되 계정과의 연결은 끊습니다. 사람을 알아볼 수 없는 집계(하루 접속자 수 등)도 남습니다.
+- 웹 버전(Playgama 등)은 포털이 자체 저장소에 진행 사본을 둘 수 있습니다. 그 사본은 해당 포털 계정에서 지워 주세요. 기기에 남은 진행은 앱을 지우거나 **설정 → 구글 계정 → 로그아웃**으로 지울 수 있습니다.
 
 ---
 
