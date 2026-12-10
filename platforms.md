@@ -47,7 +47,7 @@ redirect_from: /publishers/
     
     {% if count == current_count %}
       <a href="{{ parts[3] | relative_url }}" class="platform-card">
-        {% assign pd = site.data.platforms[parts[4]] %}
+        {% assign pkey = parts[4] %}{% assign pd = site.data.platforms[pkey] %}
         <div class="platform-name {{ platform_slug }}-platform">{% if pd.img %}{% include platform-icon.html pd=pd %}{{ platform_without_emoji | remove: "️" }}{% else %}{{ platform }}{% endif %}</div>
         <div class="platform-count">{{ count }}</div>
       </a>
