@@ -8,6 +8,7 @@ links:
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.rampsmash" }
   - { platform: playgama, url: "https://playgama.com/game/ramp-smash?clid=p_a9f58a80-a7d9-448a-9f29-ea6c123ff83b" }
   - { platform: getjar, url: "https://getjar.com/games/puzzle/ramp-smash" }
+  - { platform: jogos, url: "https://www.jogos.com/en/game/ramp-smash/" }
 tags: ["📱Mobile", "🌐Web", "🧩Puzzle", "🎱Physics"]
 colors: ["danger", "primary", "info", "info"]
 comments: false
