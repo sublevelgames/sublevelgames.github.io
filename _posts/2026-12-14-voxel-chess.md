@@ -8,7 +8,7 @@ pitch: Lead a voxel army across a 3D medieval world, merge your soldiers and bea
 links:
   - { platform: opengame, url: "https://opengame.io/g/n42q6ce9rb" }
 tags: ["🌐Web", "⏱️Jam", "♟️Strategy", "🏁Chess", "🎲Roguelike"]
-colors: ["primary", "info", "info", "info", "info"]
+colors: ["primary", "warning", "info", "info", "info"]
 comments: false
 featured: 1
 screenshots: [/images/voxel-chess-1.webp, /images/voxel-chess-2.webp, /images/voxel-chess-3.webp, /images/voxel-chess-4.webp]

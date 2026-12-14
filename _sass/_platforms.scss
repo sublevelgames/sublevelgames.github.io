@@ -187,6 +187,10 @@
   color: #212529;
 }
 
+.opengame-platform {
+  background-color: #0054FF;
+}
+
 // 플랫폼 배지 색상 (포스트 페이지용)
 .platform-badge {
   color: white !important;
@@ -298,4 +302,8 @@
 .zokogames-badge {
   background-color: #FF8432 !important;
   color: #212529 !important;
+}
+
+.opengame-badge {
+  background-color: #0054FF !important;
 }
