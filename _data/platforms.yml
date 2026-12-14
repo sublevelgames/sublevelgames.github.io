@@ -26,7 +26,7 @@ kongregate: { label: "🐜Kongregate", icon: "🐜",      name: "Kongregate",   
 newgrounds: { label: "🎨newgrounds", icon: "🎨",      name: "Newgrounds",       kind: web,   os: any,     color: "#fd7e14", img: /images/icons/platforms/newgrounds.webp, page: /platforms/newgrounds/ }
 armorgames: { label: "⚔️armorgames", icon: "⚔️",      name: "Armor Games",      kind: web,   os: any,     color: "#F4A825", text: "#212529", page: /platforms/armorgames/ }
 addictinggames: { label: "🔥addictinggames", icon: "🔥",  name: "Addicting Games",  kind: web,   os: any,     color: "#ff4500", page: /platforms/addictinggames/ }
-opengame: { label: "🔓OpenGame", icon: "🔓",       name: "OpenGame",         kind: web,   os: any,     color: "#111827", page: /platforms/opengame/ }
+opengame: { label: "🔓OpenGame", icon: "🔓",       name: "OpenGame",         kind: web,   os: any,     color: "#C6613F", img: /images/icons/platforms/opengame.svg, page: /platforms/opengame/ }
 standalone: { label: "💜Standalone", icon: "💜",      name: "Official site",    kind: web,   os: any,     color: "#6c5ce7", page: /platforms/standalone/ }
 
 # --- 웹이지만 메인 버튼 제외 ---

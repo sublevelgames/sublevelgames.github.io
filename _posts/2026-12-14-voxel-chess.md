@@ -10,6 +10,7 @@ links:
 tags: ["🌐Web", "⏱️Jam", "♟️Strategy", "🏁Chess", "🎲Roguelike"]
 colors: ["primary", "info", "info", "info", "info"]
 comments: false
+featured: 1
 screenshots: [/images/voxel-chess-1.webp, /images/voxel-chess-2.webp, /images/voxel-chess-3.webp, /images/voxel-chess-4.webp]
 ---
 Voxel Chess is a medieval chess roguelike. March your king across a 3D voxel world and fight rival lords on the chessboard. Your soldiers move like chess pieces, but they start out weak, and every run grows a different army.

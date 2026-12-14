@@ -16,7 +16,6 @@ links:
 tags: ["📱Mobile", "🌐Web", "🧩Puzzle", "🎲Roguelike", "🏰Dungeon"]
 colors: ["danger", "primary", "info", "info", "info"]
 comments: false
-featured: 1
 ---
 Magic Tower: Key of Fate is a turn-based puzzle roguelike. There is no reflex, no timer — only the floor in front of you and the question of whether you can survive it.
 
