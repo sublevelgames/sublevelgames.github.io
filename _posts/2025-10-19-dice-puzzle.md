@@ -2,7 +2,7 @@
 layout: post
 title: "🎲Dice Puzzle"
 categories: game
-image: /images/dice-puzzle.png
+image: /images/dice-puzzle.webp
 excerpt: Click cells to cycle through dice values (1, 2, 3) and solve logic puzzles.
 links:
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.dicepuzzle" }

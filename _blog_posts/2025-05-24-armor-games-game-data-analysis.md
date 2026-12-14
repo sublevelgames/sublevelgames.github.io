@@ -1,7 +1,7 @@
 ---
 layout: blog_post
 title: "⚔️Armor Games Data Analysis: Past and Present of Web Gaming Market"
-image: /images/armor-games-analysis.jpg
+image: /images/armor-games-analysis.webp
 excerpt: Deep dive into web gaming market trends through 2018-2025 Armor Games data. Analyzing game quality evolution, genre popularity, and comparing past vs present insights.
 tags: ["🗃️Data", "🎮Game", "🔎Analytics", "🖥️Web Games", "💰Market Research"]
 colors: ["info", "info", "info", "info", "info"]
@@ -82,14 +82,14 @@ Let's examine the overall status of the 999 games in our analysis.
 - Median: 42,820 plays
 - Since the average is about 3 times higher than the median, we can see that a small number of popular games drive up the overall play count.
 
-![Distribution of Play Counts - Log Scale](/images/aga02.png)
+![Distribution of Play Counts - Log Scale](/images/aga02.webp)
 
 ### Rating Status
 
 - Average rating: 7.31/10 points
 - Shows generally good quality levels, indicating [Armor Games](https://armorgames.com/)' curation effect.
 
-![Distribution of Game Ratings](/images/aga03.png)
+![Distribution of Game Ratings](/images/aga03.webp)
 
 ### Favorites
 
@@ -104,11 +104,11 @@ Looking at the relationships between game success indicators:
 - Play Count ↔ Favorites: 0.712 (strong positive correlation)
 - Rating ↔ Favorites: 0.298 (moderate positive correlation)
 
-![Correlation Matrix of Game Features](/images/aga04.png)
+![Correlation Matrix of Game Features](/images/aga04.webp)
 
 Interestingly, high ratings don't necessarily lead to high play counts. This suggests that game quality and popularity are separate factors.
 
-![Play Count vs Rating](/images/aga05.png)
+![Play Count vs Rating](/images/aga05.webp)
 
 ### User Evaluation Trends: "Are Users Getting More Critical?"
 
@@ -125,7 +125,7 @@ Analysis of yearly rating changes reveals a consistent downward trend:
 
 Particularly notable is the sharp decline starting from 2024, with average ratings dropping about 0.57 points from 2018 to 2025.
 
-![Rating Trends Over Time](/images/aga06.png)
+![Rating Trends Over Time](/images/aga06.webp)
 
 This can be interpreted as follows:
 
@@ -147,7 +147,7 @@ Analysis results show the most frequently used top genre tags:
 4. **[ADVENTURE](https://armorgames.com/category/adventure-games)**: 208 games (20.8%)
 5. **[PUZZLE PLATFORMER](https://armorgames.com/category/puzzle-platformer-games)**: 159 games (15.9%)
 
-![Top 15 Game Genre Tags](/images/aga01.png)
+![Top 15 Game Genre Tags](/images/aga01.webp)
 
 Interestingly, [puzzle](https://armorgames.com/category/puzzle-games)-related genres overwhelmingly take first place. Simply combining [PUZZLE-SKILL](https://armorgames.com/category/puzzle-skill-games) and [PUZZLE](https://armorgames.com/category/puzzle-games) reaches 58% of all games. However, analyzing the data more carefully: 175 games have only PUZZLE-SKILL, 85 games have only PUZZLE, and 160 games have both tags, so the union calculation gives 420 games, 42.0% of the total. Still not a low figure. This shows that [puzzle games](https://armorgames.com/category/puzzle-games), which are easily accessible and enjoyable in short periods, remain core content for web games due to their characteristics.
 
@@ -155,7 +155,7 @@ Interestingly, [puzzle](https://armorgames.com/category/puzzle-games)-related ge
 
 Analyzing each genre's average rating and total plays reveals interesting patterns:
 
-![Genre Performance Matrix - Quality vs Popularity by Genre](/images/aga07.png)
+![Genre Performance Matrix - Quality vs Popularity by Genre](/images/aga07.webp)
 
 #### High Quality + High Popularity Genres
 
@@ -179,7 +179,7 @@ Analyzing each genre's average rating and total plays reveals interesting patter
 
 The gaming landscape has continued evolving in recent years, with 51 qualifying genres (≥3 games each) showing distinct patterns in the 2023-2025 period. This analysis reveals how player preferences and developer focus have shifted in the modern web gaming era.
 
-![Genre Performance Matrix(2023-2025) - Quality vs Popularity by Genre](/images/aga09.png)
+![Genre Performance Matrix(2023-2025) - Quality vs Popularity by Genre](/images/aga09.webp)
 
 #### Quality Leaders in Recent Gaming
 
@@ -221,7 +221,7 @@ To understand how the web gaming market is changing, I'll compare the past 5 yea
 
 Tracking quality changes of each genre over time:
 
-![Genre Rating Changes (2023-2025 vs 2018-2022)](/images/aga10.png)
+![Genre Rating Changes (2023-2025 vs 2018-2022)](/images/aga10.webp)
 
 #### Improving Genres
 
@@ -248,7 +248,7 @@ Tracking quality changes of each genre over time:
 
 Visualizing rating changes of major genres from 2018 to 2025 in a heatmap allows us to see at a glance which years each genre performed best.
 
-![Rating Heatmap - Genres vs Years](/images/aga08.png)
+![Rating Heatmap - Genres vs Years](/images/aga08.webp)
 
 Through this analysis, developers can understand:
 

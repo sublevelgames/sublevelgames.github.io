@@ -2,7 +2,7 @@
 layout: post
 title: "👮Cop & Thief"
 categories: game
-image: /images/cop-thief.png
+image: /images/cop-thief.webp
 excerpt: Trap the thief before they slip away.
 links:
   - { platform: youtube, url: "https://youtube.com/playables/UgkxQAxgclLjtp-fx01WVIX79xRuWtMhLzEs?si=4nOWbVUMVaM0eLHV" }

@@ -2,7 +2,7 @@
 layout: post
 title: "😊Emoji Sort"
 categories: game
-image: /images/emoji-sort.png
+image: /images/emoji-sort.webp
 excerpt: Emoji Sort is a pattern recognition puzzle game where players must fill in empty cells with the correct emojis. Each puzzle presents a grid with missing emojis that follow specific patterns - such as categories, sequences, or associations. 
 links:
   - { platform: youtube, url: "https://youtube.com/playables/Ugkx2OqjJl4EroTUadpn07gN64by_3q-oX1X?si=wKZI4-MUGS9Z4PEA" }

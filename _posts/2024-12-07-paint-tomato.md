@@ -2,7 +2,7 @@
 layout: post
 title: "🍅Paint Tomato"
 categories: game
-image: /images/paint-tomato.png
+image: /images/paint-tomato.webp
 excerpt: Paint Tomato is a captivating game where your task is to paint tomatoes, beginning from the top left corner, to match the color of their adjacent companions.
 links:
   - { platform: gamepix, url: "https://www.gamepix.com/play/paint-tomato" }

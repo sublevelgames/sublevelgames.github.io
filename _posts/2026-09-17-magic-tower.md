@@ -2,7 +2,7 @@
 layout: post
 title: "🗝️Magic Tower: Key of Fate"
 categories: game
-image: /images/magic-tower.png
+image: /images/magic-tower.webp
 excerpt: A turn-based puzzle roguelike.
 links:
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.magictower" }

@@ -3,7 +3,7 @@ layout: post
 title: "Find the Set"
 icon: find-the-set
 categories: game
-image: /images/find-the-set.png
+image: /images/find-the-set.webp
 excerpt: Match three cards by matching or having all different attributes.
 links:
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.cardset" }

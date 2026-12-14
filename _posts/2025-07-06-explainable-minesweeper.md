@@ -2,7 +2,7 @@
 layout: post
 title: "💣Explainable Minesweeper"
 categories: game
-image: /images/explainable-minesweeper.png
+image: /images/explainable-minesweeper.webp
 excerpt: No 50/50. We will explain everything.
 links:
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.minesweeper" }

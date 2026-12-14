@@ -2,7 +2,7 @@
 layout: post
 title: "📦SokoMatch"
 categories: game
-image: /images/sokomatch.png
+image: /images/sokomatch.webp
 excerpt: Classic Sokoban + 3-Match!
 links:
   - { platform: itchio, url: "https://sublevelgames.itch.io/sokomatch" }

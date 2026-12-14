@@ -1,7 +1,7 @@
 ---
 layout: blog_post
 title: "♙Solving a Childhood Mystery: How BASIC Games Learned to Win"
-image: /images/basic-game-hexapawn.jpg
+image: /images/basic-game-hexapawn.webp
 excerpt: "As a teenager, I discovered incomprehensible code in a book called BASIC Computer Games. Lines 900 through 970 filled with cryptic numbers - it was the secret of how HEXAPAWN's AI learned. 50 years ago, an AI that could improve itself was created with just 19 game states and simple rules. Following the history of machine learning that started with matchboxes and beads, I finally solve a mystery from my childhood."
 tags: ["🎮Game", "♟️Strategy", "🏁Chess", "🤖Algorithm", "💻Game Dev"]
 colors: ["info", "info", "info", "info", "info"]
@@ -21,7 +21,7 @@ Want to try the game first? Play the JavaScript version [here](https://sublevelg
 
 From my teenage years until now, I've kept an old BASIC book. It's a translated version of "BASIC Computer Games" written by David H. Ahl. BASIC (Beginner's All-purpose Symbolic Instruction Code) is an old programming language designed to be easy for beginners to use. It was probably easier to use than assembler or C. I remember later creating a text-based game where seven countries fought each other in turn-based combat. It was my first game that I was quite proud of, but I've since lost the source code.
 
-![Cover of BASIC Computer Games sold on Amazon](/images/bhp01.png)
+![Cover of BASIC Computer Games sold on Amazon](/images/bhp01.webp)
 
 The reason this is labeled as Volume 1 is that it doesn't include all the games from [the original](https://archive.org/embed/101basiccomputer0000davi) that I recently looked up out of nostalgia. Perhaps the editorial team omitted some games during the translation into my native language. No Yahtzee! However, they seem to have faithfully transcribed the source code without typos. Since someone has uploaded these to [GitHub](https://github.com/GReaperEx/bcg), I was saved the trouble of retyping the source code for this review.
 
@@ -33,7 +33,7 @@ Let's first understand what this game is about. It's a type of [minichess](https
 
 As the name suggests, this game features 6 pawns, with two players each having 3. The goal is to either eliminate all of the opponent's pieces or reach the end of the board (the opponent's starting line) before they do.
 
-![Initial setup of Hexapawn](/images/bhp02.png)
+![Initial setup of Hexapawn](/images/bhp02.webp)
 
 The complete source code for Hexapawn from BASIC Computer Games can be found [here](https://github.com/GReaperEx/bcg/blob/master/hexapawn.bas). In this blog post, I won't review the entire code, but will focus on the parts that interest me.
 
@@ -96,25 +96,25 @@ The code stores the board in `B` as a two-dimensional array:
 
 The 19 possible game states stored in lines 900-945 are saved in `B(1,1)` through `B(19,9)`. For example, line 900 contains 2 game boards, and the first 9 numbers `-1,-1,-1,1,0,0,0,1,1` are stored as `B(1,1)` through `B(1,9)`, which can be represented on a 3x3 board as follows:
 
-![The above numbers represented as a board](/images/bhp03.png)
+![The above numbers represented as a board](/images/bhp03.webp)
 
 When all the data from lines 900-945 are represented as boards:
 
-![Visualization of all data boards from lines 900-945](/images/bhp04.png)
+![Visualization of all data boards from lines 900-945](/images/bhp04.webp)
 
 Now let's see what lines 950-970 mean. These are about state transitions. Each square on the 3x3 board can be represented as 1-9 from top to bottom.
 
-![Number mapping on the 3x3 board](/images/bhp05.png)
+![Number mapping on the 3x3 board](/images/bhp05.webp)
 
 This defines the actions the computer can take. For example, state 1 is `-1,-1,-1,1,0,0,0,1,1` as shown above, where the computer (black) can move pawns at positions 2 and 3. Pawn 2 can capture the white pawn at position 4 or move to position 5, and pawn 3 can move to position 6. Since there are no other actions, the remaining action slots (up to 4 maximum) are filled with 0. This is represented by the first four numbers in line 950: `24,25,36,0`.
 
-![State transition table from state 1](/images/bhp06.png)
+![State transition table from state 1](/images/bhp06.webp)
 
 Did you notice that the states shown here are not in lines 900-945? The computer doesn't need to have these states. For states resulting from the computer's actions, the human will respond with some action, and the computer only needs to have the results - that is, the states the computer can face. The states the computer can encounter on its turn are only the 19 states in lines 900-945.
 
 However, horizontally flipped states are not stored here. For example, State 1T, which is the flip of State 1, is not included. But since these states can naturally occur in the game, the code directly flips them horizontally using an array called `T` to find them.
 
-![State 1 and its horizontally flipped State 1T](/images/bhp07.png)
+![State 1 and its horizontally flipped State 1T](/images/bhp07.webp)
 
 The code stores actions in `M` as a two-dimensional array like `B`:
 
@@ -151,7 +151,7 @@ Now we need to match these defined boards with the current game board state. Aft
 
 Here, `I` loops through the 19 states in the outermost loop. In the first inner `FOR` loop, the original board array `B(I,1~9)` is horizontally flipped and stored in `T(1~9)`. `J` is the row and `K` is the column.
 
-![State 1 stored in B(1) being flipped to T](/images/bhp08.png)
+![State 1 stored in B(1) being flipped to T](/images/bhp08.webp)
 
 The second inner FOR loop checks if all values of the current game state `S` and the board `B` being traversed are the same. `<>` is the not-equal operator, which can still be found in Excel, VBA, and SQL today. If all 9 values of `S` and `B` are the same, it sets `R=0` and sends program execution to line 540 using the `GOTO` statement. The `GOTO` statement was commonly used in programming languages in the past, and here it's used to exit the entire loop immediately without going through the next loop after the inner loop ends. In modern languages, something like a `break` statement would be similar.
 
@@ -172,7 +172,7 @@ Now when we get to line 540, the index of the selected board is stored in `X`, `
 590 GOTO 820
 ```
 
-![Like AlphaGo, this AI can also resign.](/images/bhp09.png)
+![Like AlphaGo, this AI can also resign.](/images/bhp09.webp)
 
 In lines 600 and 601, the AI uses the `RND()` function to return a random value between 0 and 1, multiplies it by 4, adds 1, and converts it to an integer to store one of the values 1, 2, 3, 4 in `Y`. This is repeated until the action value `M(X,Y)` is not 0.
 
@@ -247,11 +247,11 @@ When the computer wins - that is, at line 870, it doesn't take any special actio
 890 GOTO 850
 ```
 
-![The computer deletes the action that led to defeat](/images/bhp12.png)
+![The computer deletes the action that led to defeat](/images/bhp12.webp)
 
 This is the secret of AI learning. The AI gets stronger and stronger. So how strong does it get? According to Martin Gardner, who first proposed this game, it plays perfectly after losing 11 out of 36 games. In fact, this is a [solved game](https://en.wikipedia.org/wiki/Solved_game) where black, who moves later, always wins, and if both play perfectly, black always wins in 3 moves. In the [original article](https://www.scientificamerican.com/article/mathematical-games-1962-03/), Martin Gardner said that this method would be possible for mini-checkers with 2 checker pieces each on a 4x4 board, but minichess would be too complex to be possible. In fact, Martin Gardner introduced Donald Michie's MENACE (Matchbox Educable Noughts And Crosses Engine) as the origin of Matchbox learning machines. Created in 1960, MENACE was a machine that learned tic-tac-toe with 304 matchboxes.
 
-![MENACE](/images/bhp10.png)
+![MENACE](/images/bhp10.webp)
 [Image source link](https://chalkdustmagazine.com/features/menace-machine-educable-noughts-crosses-engine/)
 
 MENACE's operating principle is similar to HEXAPAWN:
@@ -270,7 +270,7 @@ These early experiments played an important role in introducing the concept of "
 
 Now let's actually play this game. I've implemented this game in JavaScript [here](https://sublevelgames.itch.io/hexapawn). The source code is available [here](https://github.com/sublevelgames/hexapawn), so feel free to use it. You can actually see that once the AI learns about 7-8 wrong moves, it hardly loses.
 
-![Hexapawn implemented in JavaScript](/images/bhp11.png)
+![Hexapawn implemented in JavaScript](/images/bhp11.webp)
 
 # Conclusion
 

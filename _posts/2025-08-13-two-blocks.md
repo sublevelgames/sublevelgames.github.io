@@ -2,7 +2,7 @@
 layout: post
 title: "🧱Two Blocks"
 categories: game
-image: /images/two-blocks.png
+image: /images/two-blocks.webp
 excerpt: Match colorful two blocks in this puzzle game with unique mechanics.
 links:
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.twoblocks" }

@@ -12,20 +12,21 @@
 
 # --- 바로 플레이(웹) ---
 youtube: { label: "📺Youtube", icon: "📺",         name: "YouTube Playables",kind: web,   os: any,     color: "#E62117", page: /platforms/youtube/ }
-playgama: { label: "💜playgama", icon: "💜",        name: "Playgama",         kind: web,   os: any,     color: "#9b59b6", img: /images/icons/platforms/playgama.png, page: /platforms/playgama/ }
+playgama: { label: "💜playgama", icon: "💜",        name: "Playgama",         kind: web,   os: any,     color: "#9b59b6", img: /images/icons/platforms/playgama.webp, page: /platforms/playgama/ }
 getjar: { label: "🫙getjar", icon: "🫙",          name: "GetJar",           kind: web,   os: any,     color: "#F5A623", text: "#212529", page: /platforms/getjar/ }
 crazygames: { label: "🎮crazygames", icon: "🎮",      name: "CrazyGames",       kind: web,   os: any,     color: "#6B4C9A", page: /platforms/crazygames/ }
 itchio: { label: "🎮itch.io", icon: "🎮",         name: "itch.io",          kind: web,   os: any,     color: "#FA5C5C", page: /platforms/itch-io/ }
 y8: { label: "🕹️y8", icon: "🕹️",              name: "Y8",               kind: web,   os: any,     color: "#28a745", page: /platforms/y8/ }
-gamepix: { label: "▶️gamepix", icon: "▶️",         name: "GamePix",          kind: web,   os: any,     color: "#ffc107", text: "#212529", img: /images/icons/platforms/gamepix.png, page: /platforms/gamepix/ }
+gamepix: { label: "▶️gamepix", icon: "▶️",         name: "GamePix",          kind: web,   os: any,     color: "#ffc107", text: "#212529", img: /images/icons/platforms/gamepix.webp, page: /platforms/gamepix/ }
 lagged: { label: "🎯lagged", icon: "🎯",          name: "Lagged",           kind: web,   os: any,     color: "#8B44AC", page: /platforms/lagged/ }
 jogos: { label: "🎲Jogos", icon: "🎲",           name: "Jogos",            kind: web,   os: any,     color: "#7B6CF6", page: /platforms/jogos/ }
 zokogames: { label: "👀ZokoGames", icon: "👀",       name: "ZokoGames",        kind: web,   os: any,     color: "#FF8432", text: "#212529", page: /platforms/zokogames/ }
 coolmathgames: { label: "🧮coolmathgames", icon: "🧮",   name: "Coolmath Games",   kind: web,   os: any,     color: "#0077cc", page: /platforms/coolmathgames/ }
 kongregate: { label: "🐜Kongregate", icon: "🐜",      name: "Kongregate",       kind: web,   os: any,     color: "#C8102E", page: /platforms/kongregate/ }
-newgrounds: { label: "🎨newgrounds", icon: "🎨",      name: "Newgrounds",       kind: web,   os: any,     color: "#fd7e14", img: /images/icons/platforms/newgrounds.png, page: /platforms/newgrounds/ }
+newgrounds: { label: "🎨newgrounds", icon: "🎨",      name: "Newgrounds",       kind: web,   os: any,     color: "#fd7e14", img: /images/icons/platforms/newgrounds.webp, page: /platforms/newgrounds/ }
 armorgames: { label: "⚔️armorgames", icon: "⚔️",      name: "Armor Games",      kind: web,   os: any,     color: "#F4A825", text: "#212529", page: /platforms/armorgames/ }
 addictinggames: { label: "🔥addictinggames", icon: "🔥",  name: "Addicting Games",  kind: web,   os: any,     color: "#ff4500", page: /platforms/addictinggames/ }
+opengame: { label: "🔓OpenGame", icon: "🔓",       name: "OpenGame",         kind: web,   os: any,     color: "#111827", page: /platforms/opengame/ }
 standalone: { label: "💜Standalone", icon: "💜",      name: "Official site",    kind: web,   os: any,     color: "#6c5ce7", page: /platforms/standalone/ }
 
 # --- 웹이지만 메인 버튼 제외 ---
@@ -34,8 +35,8 @@ gamedistribution: { label: "▶️gamedistribution", icon: "▶️", name: "Game
 reddit: { label: "🤖Reddit", icon: "🤖",          name: "Reddit",           kind: web, main: false,   os: any,     color: "#FF4500", page: /platforms/reddit/ }
 
 # --- 앱인앱 / 설치 필요 (웹 링크가 없을 때만 메인. 기기별로 Android→Android 스토어, iPhone→App Store, PC→Steam/MS Store) ---
-toss: { label: "💙Toss", icon: "💙",            name: "Toss",             kind: app,   os: mobile,  color: "#0064ff", img: /images/icons/platforms/toss.png, page: /platforms/toss/ }
-googleplay: { label: "📱GooglePlay", icon: "📱",      name: "Google Play",      kind: store, os: android, color: "#34A853", img: /images/icons/platforms/googleplay.png, page: /platforms/googleplay/ }
+toss: { label: "💙Toss", icon: "💙",            name: "Toss",             kind: app,   os: mobile,  color: "#0064ff", img: /images/icons/platforms/toss.webp, page: /platforms/toss/ }
+googleplay: { label: "📱GooglePlay", icon: "📱",      name: "Google Play",      kind: store, os: android, color: "#34A853", img: /images/icons/platforms/googleplay.webp, page: /platforms/googleplay/ }
 galaxystore: { label: "💎GalaxyStore", icon: "💎",     name: "Galaxy Store",     kind: store, os: android, color: "#1428A0", page: /platforms/galaxystore/ }
 onestore: { label: "1️⃣OneStore", icon: "1️⃣",        name: "ONE store",        kind: store, os: android, color: "#492C82", page: /platforms/onestore/ }
 appstore: { label: "🍎AppStore", icon: "🍎",        name: "App Store",        kind: store, os: ios,     color: "#0071E3", page: /platforms/appstore/ }

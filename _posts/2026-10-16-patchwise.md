@@ -2,7 +2,7 @@
 layout: post
 title: "🧵Patchwise"
 categories: game
-image: /images/patchwise.png
+image: /images/patchwise.webp
 excerpt: a calm logic puzzle about bojagi, the Korean art of sewing scraps of cloth into one wrapping cloth.
 links:
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.patchwise" }

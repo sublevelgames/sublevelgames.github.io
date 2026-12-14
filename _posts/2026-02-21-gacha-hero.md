@@ -2,7 +2,7 @@
 layout: post
 title: "🎰Gacha Hero"
 categories: game
-image: /images/gacha-hero.png
+image: /images/gacha-hero.webp
 excerpt: Pull 3 hero cards every day.
 links:
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.gachahero" }

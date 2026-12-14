@@ -2,7 +2,7 @@
 layout: post
 title: 💊Pill Escape
 categories: game
-image: /images/pill-escape.png
+image: /images/pill-escape.webp
 excerpt: Pill Escape is a puzzle game inspired by the rush-hour style, where your goal is to slide the blue pill to the exit.
 links:
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.pillescape" }

@@ -3,7 +3,7 @@ layout: post
 title: "Janggi Checkmate"
 icon: janggi-han
 categories: game
-image: /images/janggi-checkmate.png
+image: /images/janggi-checkmate.webp
 excerpt: Korean Chess (장기) checkmate puzzles.
 links:
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.janggipuzzle" }

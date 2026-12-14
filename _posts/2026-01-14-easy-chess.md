@@ -3,7 +3,7 @@ layout: post
 title: "Easy Chess"
 icon: chess-king
 categories: game
-image: /images/easy-chess.png
+image: /images/easy-chess.webp
 excerpt: You move multiple times.
 links:
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.chessgo" }

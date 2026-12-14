@@ -2,7 +2,7 @@
 layout: post
 title: "🛤️Track Puzzle"
 categories: game
-image: /images/track-puzzle.png
+image: /images/track-puzzle.webp
 excerpt: A relaxing logic puzzle about building railways.
 links:
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.trackpuzzle" }

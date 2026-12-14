@@ -3,7 +3,7 @@ layout: post
 title: "Marble Derby"
 icon: marble
 categories: game
-image: /images/marble-derby.png
+image: /images/marble-derby.webp
 excerpt: A candy-glass marble race where perfect timing is pure speed.
 links:
   - { platform: itchio, url: "https://sublevelgames.itch.io/marble-derby" }

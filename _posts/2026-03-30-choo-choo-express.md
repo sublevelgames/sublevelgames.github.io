@@ -2,7 +2,7 @@
 layout: post
 title: "🚂Choo Choo Express"
 categories: game
-image: /images/choo-choo-express.png
+image: /images/choo-choo-express.webp
 excerpt: cozy route-planning puzzle game.
 links:
   - { platform: youtube, url: "https://youtube.com/playables/UgkxZ1oL2IlXWgcCjwk0N9aoNsu3GCvAnPyU?si=q_ahUA-iFeRiF4PN" }

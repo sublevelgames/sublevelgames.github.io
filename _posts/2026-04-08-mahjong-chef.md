@@ -2,7 +2,7 @@
 layout: post
 title: "🍳Mahjong Chef"
 categories: game
-image: /images/mahjong-chef.png
+image: /images/mahjong-chef.webp
 excerpt: Match pairs. Clear boards.
 links:
   - { platform: youtube, url: "https://youtube.com/playables/UgkxOr7xaFxfWyPqFZ5cH6pPSWCLZU2vQThi?si=GZ4iD3O_dD2fbW1V" }

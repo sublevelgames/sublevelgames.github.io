@@ -2,7 +2,7 @@
 layout: post
 title: "💡Neural Break"
 categories: game
-image: /images/neural-break.png
+image: /images/neural-break.webp
 excerpt: Hack everything.
 links:
   - { platform: playgama, url: "https://playgama.com/game/neural-break?clid=p_a9f58a80-a7d9-448a-9f29-ea6c123ff83b" }

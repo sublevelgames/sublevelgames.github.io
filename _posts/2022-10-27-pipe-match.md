@@ -2,7 +2,7 @@
 layout: post
 title: 💧Pipe Match
 categories: game
-image: /images/pipe-match.png
+image: /images/pipe-match.webp
 excerpt: Pipe Match is a rotating card game where the goal is to connect all pipes to the end.
 links:
   - { platform: youtube, url: "https://youtube.com/playables/UgkxQE2AUzbooFOwp_QjIXk9YTdQdW0rr6B6?si=pBWWcUDfNZ4pz4ck" }

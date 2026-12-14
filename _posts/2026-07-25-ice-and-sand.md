@@ -2,7 +2,7 @@
 layout: post
 title: "🧊Ice & Sand"
 categories: game
-image: /images/ice-sand.png
+image: /images/ice-sand.webp
 excerpt: Summer is the worst possible season to build a castle out of ice. Build one anyway. This is a Playgama AFK Summer Jam 2026 submission.
 links:
   - { platform: youtube, url: "https://youtube.com/playables/UgkxwA42gmnfZ1cuhCil3Tng_pr3gMdwwisF?si=PvRygDIUaf865Bwe" }

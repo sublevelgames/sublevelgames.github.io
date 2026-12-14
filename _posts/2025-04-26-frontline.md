@@ -2,7 +2,7 @@
 layout: post
 title: "🪖Frontline"
 categories: game
-image: /images/frontline.png
+image: /images/frontline.webp
 excerpt: A hex-based turn strategy game about finding the perfect balance. This is a Gamedev.js Jam 2025 submission.
 links:
   - { platform: itchio, url: "https://sublevelgames.itch.io/frontline" }

@@ -3,7 +3,7 @@ layout: post
 title: "Domino Idle"
 icon: domino
 categories: game
-image: /images/domino-idle.png
+image: /images/domino-idle.webp
 excerpt: Place dominoes, knock them down, earn coins.
 links:
   - { platform: itchio, url: "https://sublevelgames.itch.io/domino-idle" }

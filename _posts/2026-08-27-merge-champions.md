@@ -2,7 +2,7 @@
 layout: post
 title: "🏆Merge Champions"
 categories: game
-image: /images/merge-champions.png
+image: /images/merge-champions.webp
 excerpt: a merge auto-battler
 links:
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.linebattle" }

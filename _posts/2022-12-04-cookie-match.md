@@ -2,7 +2,7 @@
 layout: post
 title: 🍪Cookie Match
 categories: game
-image: /images/cookie-match.png
+image: /images/cookie-match.webp
 excerpt: Cookie Match is a sliding puzzle game where you must match each cookie to its corresponding cutter.
 links:
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.cookiematch" }

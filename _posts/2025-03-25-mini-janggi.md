@@ -3,7 +3,7 @@ layout: post
 title: "Mini Janggi"
 icon: janggi-jol
 categories: game
-image: /images/mini-janggi.png
+image: /images/mini-janggi.webp
 excerpt: Mini Janggi offers a streamlined take on Korean chess, set on a 7x7 board for quick, engaging matches. Players strategically maneuver the Han army pieces to capture the enemy king, utilizing unique moves that differ from international chess. It’s an inviting twist on a classic strategy game.
 links:
   - { platform: gamepix, url: "https://www.gamepix.com/play/mini-janggi" }

@@ -2,7 +2,7 @@
 layout: post
 title: "🚀Neon Breaker"
 categories: game
-image: /images/neon-breaker.png
+image: /images/neon-breaker.webp
 excerpt: A vertical arcade space shooter with a roguelite heart.
 links:
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.neonbreaker" }

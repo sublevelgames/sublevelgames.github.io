@@ -2,7 +2,7 @@
 layout: post
 title: "🍓Picture Blocks"
 categories: game
-image: /images/picture-blocks.png
+image: /images/picture-blocks.webp
 excerpt: Match fruit blocks! 1+1=0
 links:
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.pictureblocks" }

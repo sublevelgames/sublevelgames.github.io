@@ -2,7 +2,7 @@
 layout: post
 title: "📍Dot and Dot"
 categories: game
-image: /images/dot-and-dot.png
+image: /images/dot-and-dot.webp
 excerpt: Dot and Dot is a vibrant puzzle game where players connect matching dots without crossing paths. With 1000 challenging levels, features like hints, auto-complete, and right-click line removal enhance the experience, testing your logic and spatial skills.
 links:
   - { platform: youtube, url: "https://youtube.com/playables/Ugkx9x0vUYocbaSz7h_K53mwFxbMqMQt_KZd?si=xmcVK9qrUXBl1aiO" }

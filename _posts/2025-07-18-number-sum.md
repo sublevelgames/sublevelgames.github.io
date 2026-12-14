@@ -2,7 +2,7 @@
 layout: post
 title: "➕Number Sum"
 categories: game
-image: /images/number-sum.png
+image: /images/number-sum.webp
 excerpt: Match all target sums.
 links:
   - { platform: youtube, url: "https://youtube.com/playables/UgkxeYgdIX8nKlRBVN5soYTbBPDtLF-moqm1?si=x6WYxq1RqRMw7_ke" }

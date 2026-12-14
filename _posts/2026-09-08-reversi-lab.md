@@ -3,7 +3,7 @@ layout: post
 title: "Reversi Lab"
 icon: reversi-lab
 categories: game
-image: /images/reversi-lab.png
+image: /images/reversi-lab.webp
 excerpt: what happens if you change one rule?
 links:
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.reversilab" }

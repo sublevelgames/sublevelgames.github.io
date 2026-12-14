@@ -2,7 +2,7 @@
 layout: post
 title: "🐸Frog Puzzle"
 categories: game
-image: /images/frog-puzzle.png
+image: /images/frog-puzzle.webp
 excerpt: Stop frogs from reaching the walkway by removing lily pads.
 links:
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.frog" }

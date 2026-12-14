@@ -2,7 +2,7 @@
 layout: post
 title: "🔠Word Sudoku"
 categories: game
-image: /images/word-sudoku.png
+image: /images/word-sudoku.webp
 excerpt: A relaxing crossword puzzle played with wooden letter blocks.
 links:
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.wordsudoku" }

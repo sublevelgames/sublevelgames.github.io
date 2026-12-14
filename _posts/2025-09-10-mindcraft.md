@@ -3,7 +3,7 @@ layout: post
 title: Mindcraft
 icon: mindcraft
 categories: game
-image: /images/mindcraft.jpg
+image: /images/mindcraft.webp
 excerpt: Do you like Bloxorz? We have more gimmicks and blocks.
 links:
   - { platform: steam, url: "https://store.steampowered.com/app/3974510/Mindcraft/" }

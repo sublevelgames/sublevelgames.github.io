@@ -2,7 +2,7 @@
 layout: post
 title: 🥝Fruits Match
 categories: game
-image: /images/fruits-match.png
+image: /images/fruits-match.webp
 excerpt: Fruits Match is a match-three game where you collect three matching tiles to clear them.
 links:
   - { platform: youtube, url: "https://youtube.com/playables/Ugkx5uiT1C_zuqkF760gpbu4z7O6ft0TMpVd?si=lstC_0RJT362FynY" }

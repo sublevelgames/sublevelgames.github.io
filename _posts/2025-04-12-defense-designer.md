@@ -2,7 +2,7 @@
 layout: post
 title: "🏰Defense Designer"
 categories: game
-image: /images/defense-designer.png
+image: /images/defense-designer.webp
 excerpt: Defense Designer is a strategic tower defense game where you must protect your castle against waves of relentless enemies. Build and upgrade different types of towers, construct walls, and manage your resources wisely to survive increasingly difficult challenges.
 links:
   - { platform: itchio, url: "https://sublevelgames.itch.io/defense-designer" }

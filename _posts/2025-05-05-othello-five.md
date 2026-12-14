@@ -3,7 +3,7 @@ layout: post
 title: "Othello Five"
 icon: othello-five
 categories: game
-image: /images/othello-five.png
+image: /images/othello-five.webp
 excerpt: Classic Othello + Five-in-a-row!
 links:
   - { platform: itchio, url: "https://sublevelgames.itch.io/othello-five" }

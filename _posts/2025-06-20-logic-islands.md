@@ -2,7 +2,7 @@
 layout: post
 title: "🏝️Logic Islands"
 categories: game
-image: /images/logic-islands.png
+image: /images/logic-islands.webp
 excerpt: Nurikabe-like grid puzzle
 links:
   - { platform: itchio, url: "https://sublevelgames.itch.io/logic-islands" }

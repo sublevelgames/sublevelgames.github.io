@@ -1,7 +1,7 @@
 ---
 layout: blog_post
 title: "🏝️Nurikabe Map Generation with WFC algorithm"
-image: /images/nurikabe-map-gen.jpg
+image: /images/nurikabe-map-gen.webp
 excerpt: "Exploring how Wave Function Collapse (WFC) algorithm solved map generation failures for Logic Islands' Modern, Minimal, and Yin-Yang rulesets at sizes above 7x7. Learn how proper tile connections and constraints can automatically generate maps satisfying complex puzzle rules."
 tags: ["🎮Game", "🧩Puzzle", "🤖Algorithm", "🌱PCG", "💻Game Dev"]
 colors: ["info", "info", "info", "info", "info"]
@@ -23,7 +23,7 @@ comments: true
 
 [WFC (Wave Function Collapse)](https://github.com/mxgmn/WaveFunctionCollapse) is a type of PCG (Procedural Contents Generation) algorithm that analyzes the connectivity patterns of source material to generate output with identical connectivity relationships. Texture Synthesis is the general term for this technique, which creates large result images from small source images.
 
-![WFC creates large images from original images](/images/nmg01.png)
+![WFC creates large images from original images](/images/nmg01.webp)
 
 WFC creates new results based on complex connectivity relationships from the source. Since denser connectivity patterns require more computational resources, it's better suited for generating sparse outputs. Examples include simple 2D pixel art, 3D tile models, or tile-based game maps shown in the original algorithm.
 
@@ -31,7 +31,7 @@ WFC creates new results based on complex connectivity relationships from the sou
 
 Logic Islands is heavily influenced by [Nurikabe](https://www.nikoli.co.jp/en/puzzles/nurikabe/) published by Nikoli and the Logic Puzzles from Islands of Insight developed by Lunarch Studios. Nurikabe is a game where each cell in a grid is designated as either island or wall. Numbers in the grid indicate island sizes, each island must contain exactly one number, all walls must be connected, and no 2x2 wall blocks are allowed. Logic Islands uses these conditions as its Classic rule set.
 
-![The process of solving nurikabe puzzles, from Nikoli](/images/nmg02.png)
+![The process of solving nurikabe puzzles, from Nikoli](/images/nmg02.webp)
 
 Nurikabe has many derivative rules, each existing as separate games.
 
@@ -39,7 +39,7 @@ Nurikabe has many derivative rules, each existing as separate games.
 
 [Islands of Insight](https://store.steampowered.com/app/2071500/Islands_of_Insight/) is a fantastic 3D game offering over 10,000 puzzles across 24 types. These puzzles require various skills including reflexes, logic, and observation. Among them, Logic Grid is a game that purely requires logical thinking. Logic Grid breaks down Nurikabe's basic form further, creating various variations by having players complete patterns without numbers, adding exceptions to certain rules, or introducing additional rules.
 
-![Islands of Insight's Logic Grid rule types](/images/nmg03.png)
+![Islands of Insight's Logic Grid rule types](/images/nmg03.webp)
 
 # 6 Rule Sets of Logic Islands 
 
@@ -67,7 +67,7 @@ Nurikabe has many derivative rules, each existing as separate games.
 
 Finally, **Yin-Yang** removes numbers from islands but requires all walls to be connected, all islands to be connected, and forbids both 2x2 walls and 2x2 islands, creating map patterns resembling interlocking yin-yang symbols.
 
-![Map examples of Logic Islands' 6 Rule Sets](/images/nmg04.png)
+![Map examples of Logic Islands' 6 Rule Sets](/images/nmg04.webp)
 
 # Problems with 3 Rules
 
@@ -75,11 +75,11 @@ If everything had ended after creating the map generator, there wouldn't have be
 
 The issue with these rule sets was their inability to generate valid wall patterns. The puzzle generation order in my generator worked like this:
 
-![Simplified process](/images/nmg05.png)
+![Simplified process](/images/nmg05.webp)
 
 For Modern, Minimal, and Yin-Yang, I implemented wall pattern generation using WFC.
 
-![Process using WFC for Modern, Minimal, Yin-Yang](/images/nmg06.png)
+![Process using WFC for Modern, Minimal, Yin-Yang](/images/nmg06.webp)
 
 # Solving Problems with WFC in Detail
 
@@ -91,17 +91,17 @@ If we can effectively express these two conditions with WFC, we can significantl
 
 For map generation, we commonly used Simple-Tiled WFC. Unlike the more complex Overlapping WFC, Simple-Tiled WFC stores each tile and its connection information, then uses this to generate outputs. In the figure below, Simple-Tiled WFC defines 7 types of tiles (a), uses the connection relationships where roads meet non-roads (b), and generates the result (c).
 
-![Example of Simple-Tiled WFC output generation. Source: [https://ieeexplore.ieee.org/abstract/document/10443044/](https://ieeexplore.ieee.org/abstract/document/10443044/), Tileset: kenney](/images/nmg07.png)
+![Example of Simple-Tiled WFC output generation. Source: [https://ieeexplore.ieee.org/abstract/document/10443044/](https://ieeexplore.ieee.org/abstract/document/10443044/), Tileset: kenney](/images/nmg07.webp)
 
 Now let's apply this model to creating wall patterns for Logic Islands. First, we need to define tiles. The basic tiles we'll use are these 15 types:
 
-![15 types of tiles to use](/images/nmg08.png)
+![15 types of tiles to use](/images/nmg08.webp)
 
 I defined the tiles this way because I used a similar method when creating [Flow Free](https://play.google.com/store/apps/details?id=com.bigduckgames.flow) game maps, and it was very effective. For those interested in more details, please refer to [this paper](https://www.researchgate.net/publication/378377175_Puzzle-Level_Generation_with_Simple-tiled_and_Graph-based_Wave_Function_Collapse_Algorithms), and also check out [this game](/dot-king/) and [this game](/dot-and-dot/).
 
 To briefly discuss Flow Free map generation, since all given node pairs must be connected and all given surfaces must be filled, we actively used constraints in WFC. After filling the entire game map, we completed the Flow Free map by giving each line a different color.
 
-![Flow Free map generation example](/images/nmg09.png)
+![Flow Free map generation example](/images/nmg09.webp)
 
 Now returning to Logic Islands, let me explain the tiles used here.
 
@@ -151,11 +151,11 @@ const tiles = {
 
 Now that we've finished defining tiles, let's look at connection relationships. For connections, it seems we should connect tiles that have connections with each other, and tiles without connections with each other. Following this logic, Tile 0 would meet these tiles:
 
-![Tile 0's Left/Up/Right/Down connection relationships](/images/nmg10.png)
+![Tile 0's Left/Up/Right/Down connection relationships](/images/nmg10.webp)
 
 Looking at Tile 0's connection relationships, we can see that tiles attached to the Left have connections at the center-right. The same applies to other directions.
 
-![Tiles attached to Tile 0's Left. They have connections at the center-right](/images/nmg11.png)
+![Tiles attached to Tile 0's Left. They have connections at the center-right](/images/nmg11.webp)
 
 There are many tiles that can connect in each direction. However, arranging them this way makes the wall shapes too busy. The key to this map generation is to remove as much as possible from these connection relationships according to each ruleset's conditions.
 
@@ -172,29 +172,29 @@ Unlike the original Nurikabe Classic rules, it allows 2x2 walls while forbidding
 
 Lines generated by WFC become islands, where tiles with connections become islands and the rest become walls.
 
-![WFC tile settings and completed Modern map example](/images/nmg12.png)
+![WFC tile settings and completed Modern map example](/images/nmg12.webp)
 
 To ensure these connections are made correctly, first we need to prevent lines from touching each other. In other words, there should always be an empty tile (tile 15) between lines. Otherwise, lines will stick together and we won't be able to identify island regions.
 
-![Map generation example when lines stick together](/images/nmg13.png)
+![Map generation example when lines stick together](/images/nmg13.webp)
 
 To achieve this, we need to modify tile connection relationships so that only empty tile 15 can appear in non-line directions.
 
-![Modified so only empty tiles come to Tile 0's Up/Right/Down](/images/nmg14.png)
+![Modified so only empty tiles come to Tile 0's Up/Right/Down](/images/nmg14.webp)
 
 This separates islands and reduces the probability of 2x2 islands forming. Additional measures are needed to prevent 2x2 islands from forming. Specifically, we need to restrict connections between L-L, L-T, and T-T. To prevent complexity, we don't use tile 14 (Cross). If we were to use it, we'd also need to restrict connections between L-Cross, T-Cross, and Cross-Cross.
 
 Below are the connection relationships for tiles 4 and 10 (L tile and T tile) with these constraints applied. Tiles that can meet L and T are limited to horizontal/vertical lines and terminal nodes. Since we don't use the Cross tile, tile 14 has been removed, and the empty tile has been renumbered from 15 to 14.
 
-![Connection relationships for Tile 4 and Tile 10 for Modern](/images/nmg15.png)
+![Connection relationships for Tile 4 and Tile 10 for Modern](/images/nmg15.webp)
 
 One final processing step remains. To ensure lines appear as intended, we force empty tiles to appear on the map's outer edges - that is, cells where `x=-1 || x=width || y=-1 || y=height`. This way, tiles inside the map that touch the outer edges will have tiles adjacent to empty tiles, eliminating cases where lines extend outside the map and get cut off.
 
-![Forcing empty tiles on the map's outer edges](/images/nmg16.png)
+![Forcing empty tiles on the map's outer edges](/images/nmg16.webp)
 
 With these configured connection relationships, island patterns that match the Modern ruleset are generated well even at large sizes. While original Nurikabe only presents numbers, Logic Islands presents parts of islands and walls as fixed (green dotted lines) for easier difficulty levels.
 
-![12x12 Modern ruleset map example](/images/nmg17.png)
+![12x12 Modern ruleset map example](/images/nmg17.webp)
 
 ## Minimal
 
@@ -208,15 +208,15 @@ The Minimal ruleset is as follows:
 
 Due to the special rule, all walls must have an area of 3. Areas connected by lines must equal 3, which in WFC terms means only terminal + middle node + terminal formations are possible. Here, middle nodes are L tiles, vertical lines, and horizontal lines. T tiles aren't necessary either. Therefore, the tiles used are reduced to 11 types, fitting the name "Minimal."
 
-![11 types of tiles used in Minimal ruleset](/images/nmg18.png)
+![11 types of tiles used in Minimal ruleset](/images/nmg18.webp)
 
 We need to prohibit unnecessary connections in the connection relationships. We prohibit terminal-terminal (because it could create 2-cell areas), L-L, L-straight line, and straight line-straight line connections, and prevent lines from touching each other like in Modern. All tile connection relationships are shown below.
 
-![Connection relationships for all tiles in Minimal ruleset](/images/nmg19.png)
+![Connection relationships for all tiles in Minimal ruleset](/images/nmg19.webp)
 
 With these configured connection relationships, wall patterns matching the Minimal ruleset are generated well even at large sizes. Notably, we don't need any special processing to satisfy the special rule *all wall areas must have size 3*. Just through WFC's connection relationships alone, all maps are guaranteed to have wall areas of size 3.
 
-![12x9 Minimal ruleset map example](/images/nmg20.png)
+![12x9 Minimal ruleset map example](/images/nmg20.webp)
 
 ## Yin-Yang
 
@@ -230,7 +230,7 @@ Finally, the Yin-Yang ruleset is configured as follows:
 
 Yin-Yang is the most different ruleset from original Nurikabe as islands have no numbers. Like the Eastern Taiji symbol, yin and yang are interlocked with each other.
 
-![Taiji pattern with interlocking yin and yang](/images/nmg21.jpg)
+![Taiji pattern with interlocking yin and yang](/images/nmg21.webp)
 
 We need 1 type each for islands and walls, and both require constraints for forbidden 2x2 walls and forbidden 2x2 islands, so this time we need to create both islands and walls as WFC lines. Since islands and walls must touch each other, we need to remove the processing that prevents lines from touching in the connection relationships.
 
@@ -238,11 +238,11 @@ All tiles can be used, and connections between terminal-terminal, L-L, L-T, L-Cr
 
 Below are the connection relationships for tiles 4 and 10 (L tile and T tile) with these constraints applied. Compared to the Modern ruleset, the difference is that lines can attach to Tile 4's Right/Down and Tile 10's Down.
 
-![Connection relationships for Tile 4 and Tile 10 for Yin-Yang](/images/nmg22.png)
+![Connection relationships for Tile 4 and Tile 10 for Yin-Yang](/images/nmg22.webp)
 
 When generating maps according to connection relationships, more lines appear in larger maps. We then select the 2 largest areas by size and turn the rest into blocked cells to make them unmodifiable. Starting from terminal nodes, we turn a certain number of tiles into blocked cells to add randomness to the map.
 
-![12x11 Yin-Yang ruleset map example](/images/nmg23.png)
+![12x11 Yin-Yang ruleset map example](/images/nmg23.webp)
 
 # Conclusion
 

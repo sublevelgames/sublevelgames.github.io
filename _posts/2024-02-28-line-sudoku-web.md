@@ -2,7 +2,7 @@
 layout: post
 title: "🔢Line Sudoku"
 categories: game
-image: /images/line-sudoku.png
+image: /images/line-sudoku.webp
 excerpt: Fill a grid with unique numbers in rows, columns, and streams of connected cells.
 links:
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.linesudoku1" }

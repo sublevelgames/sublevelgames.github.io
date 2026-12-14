@@ -2,7 +2,7 @@
 layout: post
 title: "🐑Flock Fence"
 categories: game
-image: /images/flock-fence.png
+image: /images/flock-fence.webp
 excerpt: Help the sheepdog guard the flock in Flock Fence.
 links:
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.flockfence" }

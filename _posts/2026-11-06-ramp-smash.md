@@ -2,7 +2,7 @@
 layout: post
 title: "🐣Ramp Smash"
 categories: game
-image: /images/ramp-smash.png
+image: /images/ramp-smash.webp
 excerpt: Drop marbles, flip the ramps and smash the ice to free the trapped critters.
 links:
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.rampsmash" }

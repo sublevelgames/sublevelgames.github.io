@@ -2,7 +2,7 @@
 layout: post
 title: "➡️Arrow Escape 3D"
 categories: game
-image: /images/arrow-escape-3d.png
+image: /images/arrow-escape-3d.webp
 excerpt: Tap arrows to escape, 3D!
 links:
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.arrowescape3d" }

@@ -2,7 +2,7 @@
 layout: post
 title: "🔢Line Sudoku!"
 categories: game
-image: /images/line-sudoku-1.png
+image: /images/line-sudoku-1.webp
 excerpt: sudoku + stream 
 links:
   - { platform: appstore, url: "https://apps.apple.com/us/app/line-sudoku/id6745803906" }

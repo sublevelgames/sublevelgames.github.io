@@ -19,7 +19,7 @@
 layout: post
 title: "🚗Park Sort"
 categories: game
-image: /images/park-sort.png
+image: /images/park-sort.webp
 excerpt: A colorful parking puzzle.
 pitch: Tap the arrow, clear the jam, park every car in the right garage.
 links:
@@ -92,7 +92,7 @@ links:
 | 9 | 🧮 Coolmath Games |
 | 10 | 🐜 Kongregate |
 | 11 | 🎨 Newgrounds |
-| 12 | ⚔️ Armor Games · 🔥 Addicting Games |
+| 12 | ⚔️ Armor Games · 🔥 Addicting Games · 🔓 OpenGame |
 | 13 | 💜 Official site |
 | 메인 제외 | ▶️ GameMonetize · ▶️ GameDistribution · 🤖 Reddit (`main: false` — 작은 버튼으로만 표시) |
 | 웹 링크가 없을 때 | 기기별로 정합니다. Android → Google Play / Galaxy Store / ONE store, iPhone → App Store, PC → Steam / MS Store. 그다음이 💙 Toss |
@@ -108,7 +108,7 @@ links:
 | `appstore` | App Store | iOS 스토어 |
 | `steam` `msstore` | Steam, Microsoft Store | PC 스토어 |
 | `toss` | Toss | 앱인앱 |
-| `playgama` `getjar` `itchio` `youtube` `crazygames` `gamepix` `y8` `lagged` `jogos` `gamemonetize` `newgrounds` `coolmathgames` `kongregate` `addictinggames` `armorgames` `gamedistribution` `reddit` | 각 포털 | 웹(바로 플레이) |
+| `playgama` `getjar` `itchio` `youtube` `crazygames` `gamepix` `y8` `lagged` `jogos` `gamemonetize` `newgrounds` `coolmathgames` `kongregate` `addictinggames` `armorgames` `opengame` `gamedistribution` `reddit` | 각 포털 | 웹(바로 플레이) |
 | `standalone` | Official site | 자체 사이트 |
 
 ### 새 플랫폼 추가
@@ -128,7 +128,7 @@ links:
 ## 5. 이미지
 
 - **대표 이미지(`image`)**: 16:9, **1280×720** 권장. 카드와 히어로 모두 16:9로 잘리므로 로고와 핵심 그림은 가운데 80% 안에 두세요.
-- 용량은 **300KB 이하**를 목표로 합니다. 지금 `images/`에는 1~3MB짜리 PNG가 있어 홈 로딩이 느립니다. 새 이미지는 WebP(품질 80)나 압축된 JPG로 올리세요.
+- 용량은 **300KB 이하**를 목표로 합니다. 이미지는 모두 WebP(품질 80 안팎)로 올리세요. 2026-12-14에 기존 PNG·JPG·GIF를 모두 WebP로 바꿨습니다(움직이는 GIF는 애니메이션 WebP. WebP로 바꾸면 오히려 커지는 pxj10·pxj11.gif 두 개만 GIF로 남겨 둠).
 - 파일 이름은 페이지 슬러그와 맞춥니다: `images/park-sort.webp`, 스크린샷은 `images/park-sort-1.webp` …
 - 스크린샷은 스토어용 세로 이미지를 그대로 써도 됩니다(갤러리 높이 320px 기준으로 표시).
 

@@ -2,7 +2,7 @@
 layout: post
 title: "🔘Big Button Drift"
 categories: game
-image: /images/big-button-drift.png
+image: /images/big-button-drift.webp
 excerpt: One big button. Hold to drift, let go to boost.
 links:
   - { platform: itchio, url: "https://sublevelgames.itch.io/big-button-drift" }

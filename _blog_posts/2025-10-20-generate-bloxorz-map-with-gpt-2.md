@@ -1,7 +1,7 @@
 ---
 layout: blog_post
 title: "✨Generating Bloxorz Game Levels with GPT-2"
-image: /images/generating_bloxorz_gpt2.png
+image: /images/generating_bloxorz_gpt2.webp
 excerpt: "Exploring how GPT-2, a 2019 language model, can generate Bloxorz puzzle levels through text-based map representation. This post examines the limitations of traditional search-based puzzle generation and introduces LLM-based procedural content generation as an alternative approach for indie game developers facing content production bottlenecks."
 tags: ["🎮Game", "🧩Puzzle", "🤖Algorithm", "🌱PCG", "💻Game Dev"]
 colors: ["info", "info", "info", "info", "info"]
@@ -17,7 +17,7 @@ hidden: false
 <span class="badge badge-info">💻Game Dev</span>
 
 
-![Mindcraft on Steam](/images/mindcraft.jpg)
+![Mindcraft on Steam](/images/mindcraft.webp)
 
 
 Want to try the game first? You can play the [web demo version](https://sublevelgames.itch.io/mindcraft-demo) here. Don't forget to add it to your [Steam wishlist](https://store.steampowered.com/app/3974510/Mindcraft/)!
@@ -29,12 +29,12 @@ This blog post explores how to generate Bloxorz game maps using GPT-2, a topic t
 
 In modern video game development, producing game design content is a representative bottleneck that requires high costs and time investment. The market is changing rapidly, and notably, more games are being released on the Steam platform every year. [^1] Among all games released on Steam in 2024, 98.9% were indie games [^2], showing an overwhelming proportion of small-scale developers. The smaller the development company, the more limited the manpower and resources, which increases the burden of game design content production. Recently, in the fields of game art and marketing assets, various content production has become possible with tools like Stable Diffusion, Midjourney, and Veo3, but specialized content production tools and techniques targeting game design are still lacking.
 
-![Statistics on the number of games released on Steam each year](/images/gpt2b00.png)  
+![Statistics on the number of games released on Steam each year](/images/gpt2b00.webp)  
 *Statistics on the number of games released on Steam each year*
 
 The infinite possibilities when LLM is applied to other fields, combined with the fact that no remarkable achievements have been made in this area yet, are attracting game developers and researchers to game design content production. Recent major research includes Sokoban level generation through direct level data learning [^3], VGDL (Videogame Description Language)-based simultaneous game and rule/level generation [^4], and automatic PuzzleScript game generation and testing [^5].
 
-![VGDL game generation prompt example](/images/gpt2b01.png)  
+![VGDL game generation prompt example](/images/gpt2b01.webp)  
 *Prompt structure for VGDL (Videogame Description Language)-based simultaneous generation of games and rules/levels. It learns game rules and level structures together.[^4]*
 
 
@@ -42,7 +42,7 @@ The infinite possibilities when LLM is applied to other fields, combined with th
 
 [Bloxorz](https://www.crazygames.com/game/bloxorz) is a classic puzzle game famous for its simple rules and high difficulty, which gained great popularity during the Adobe Flash era in the mid-2000s.
 
-![Bloxorz screenshot](/images/gpt2b02.png)
+![Bloxorz screenshot](/images/gpt2b02.webp)
 
 Players must roll a 1x1x2 rectangular block with arrow keys to fit it precisely into a designated hole. The floor has various gimmicks, including bridges that can be created or removed, orange blocks that collapse unless weight is distributed, and switches that temporarily split the block into two pieces.
 
@@ -63,7 +63,7 @@ _...g.
 _.....
 ```
 
-![Map image visualization](/images/gpt2b03.png)
+![Map image visualization](/images/gpt2b03.webp)
 
 How should we determine the starting point with the backward reasoning technique? First, we must start from the solution state, so we start at point g. Let's arbitrarily mark the block as `1`.
 ```
@@ -75,19 +75,19 @@ _...1.
 _.....
 ```
 
-![Map image visualization starting from solution state](/images/gpt2b04.png)
+![Map image visualization starting from solution state](/images/gpt2b04.webp)
 
 What about the next state? There are two cases where the block can move to reach the correct position. Moving right or down would cause the block to fall below the game space and end the game, so these are not appropriate actions.
 
-![Map image visualization starting from solution state+1](/images/gpt2b05.png)
+![Map image visualization starting from solution state+1](/images/gpt2b05.webp)
 
 Continue taking actions this way, and set the game starting position as a state sufficiently far from the goal. Any repetitive movements in between should be removed. For example, starting from the top-left starting point as shown below, the problem can be solved in just 6 turns.
 
-![Solving problem from starting state](/images/gpt2b06.gif)
+![Solving problem from starting state](/images/gpt2b06.webp)
 
 This is called search-based generation technique. What's the problem? First, code processing becomes complex when gimmicks are intertwined. In the case of the bridge gimmick below, it must start in an activated state and then be deactivated. If there are about two more such gimmicks, each case must be considered.
 
-![Processing bridge gimmick](/images/gpt2b07.gif)
+![Processing bridge gimmick](/images/gpt2b07.webp)
 
 Additionally, as the search space grows, the number of nodes to search increases exponentially. While effective search techniques can be used to prune as much as possible, otherwise problems such as infinite loops may occur. If you present "a problem that requires at least 20 moves on a 12x12 map," the backward reasoning technique may or may not be effective. And having more tools in the toolbox is always better than having fewer. The tool newly attracting attention from PCG researchers is LLM.
 
@@ -96,17 +96,17 @@ Additionally, as the search space grows, the number of nodes to search increases
 
 GPT-2 is the second version of OpenAI's large-scale artificial intelligence language model released in 2019. The parameters, which are used as a unit almost equivalent to LLM performance, range from 117M to 1.5B in various sizes. The successor model GPT-3 had a significantly increased parameter size of 175B, and as of 2025, LLMs have parameters ranging from tens of billions to hundreds of billions. In short, GPT-2 has lower performance than current LLMs.
 
-![GPT-2, auto-regressive model](/images/gpt2b08.gif)  
+![GPT-2, auto-regressive model](/images/gpt2b08.webp)  
 *GPT-2, auto-regressive model. [Image Source Link](https://jalammar.github.io/illustrated-gpt2/)*
 
 GPT-2 is auto-regressive. This characteristic means that generated tokens are added to the input sequence at the next step, becoming new input. Game levels have sequential dependencies—when a block is placed, there's a high probability that related blocks will be placed next to it—which makes auto-regressive generation a useful feature for game level generation. For example, in Super Mario, if you place a block at a certain position, the adjacent space must be within jumpable distance and there must be a platform to land on.
 
-![Image showing sequential dependencies in Mario](/images/gpt2b09.png)  
+![Image showing sequential dependencies in Mario](/images/gpt2b09.webp)  
 *[Image Source Link](https://medium.com/@eway/using-a-generative-adversarial-network-to-author-playable-super-mario-bros-levels-223736bd4ce)*
 
 A research example that uses GPT-2 to create practical game levels is "Level generation through large language models"[^3]. This 2023 study from New York University generates Sokoban levels. Sokoban is a puzzle game released in 1982 by Japanese software company Thinking Rabbit, where players must push boxes in a warehouse to designated locations. Countless games have been influenced by it, including [Baba is You](https://store.steampowered.com/app/736260/Baba_Is_You/) and [Monster's Expedition](https://store.steampowered.com/app/1052990/A_Monsters_Expedition/), making Sokoban recognized as its own genre. Due to its high difficulty, it functions as one of the benchmarks for level generation algorithms.
 
-![Level generation results from "Level generation through large language models"](/images/gpt2b10.png)  
+![Level generation results from "Level generation through large language models"](/images/gpt2b10.webp)  
 *The above results demonstrate that the LLM didn't simply memorize the original data by generating levels with GPT-2 and then comparing them with the levels in the original Boxoban dataset that have the closest edit distance.*
 
 While the research also covers GPT-3, GPT-2 can generate maps that are suitable for use, and crucially, it is appropriate for training on a local computer with around 8GB of GPU RAM, so we will continue to use GPT-2 here.
@@ -120,7 +120,7 @@ The code covered in this blog can be found [here](https://github.com/sublevelgam
 
 Mindcraft is a block-rotating puzzle game heavily influenced by Bloxorz, featuring about 10 gimmicks not present in the original, 198 completely new maps, and 7 beautiful world themes.
 
-![Mindcraft gameplay screenshot](/images/gpt2b11.png)  
+![Mindcraft gameplay screenshot](/images/gpt2b11.webp)  
 *Initial state and near-completion state of a map with the bridge gimmick*
 
 
@@ -140,16 +140,16 @@ Here, we verify whether new levels can be generated for cases with no gimmicks i
 To view the original maps, you can run visualizer.html located in the same folder. To run it on a web server, follow these steps:
 
 1. Download the Windows Installer from the Simple Webserver site.
-![](/images/gpt2b12.png)
+![](/images/gpt2b12.webp)
 
 2. Register the path where visualizer.html is located as a new entry in the web server.
-![](/images/gpt2b13.png)
+![](/images/gpt2b13.webp)
 
 3. Enter the web server address in the address bar or click the generated local web server's Web Server URL to access the local web server.
-![](/images/gpt2b14.png)
+![](/images/gpt2b14.webp)
 
 4. Click visualizer.html to launch the visualization tool.
-![](/images/gpt2b15.png)
+![](/images/gpt2b15.webp)
 
 We have prepared over 2,000 maps for each type, and you can sort the maps by solution length (corresponding to difficulty) and switch count (which only applies to the switch gimmick).
 
@@ -173,7 +173,7 @@ To summarize the symbols used in the maps:
 
 `A`, `B`, `C`, `D`, `E`: Walls that move when switches are pressed. When a switch is pressed, the wall lowers and functions the same as ground.
 
-![Example of a map with five switches](/images/gpt2b16.png)  
+![Example of a map with five switches](/images/gpt2b16.webp)  
 *Example of a map with five switches. It's complex, with a minimum move count of around 27.*
 
 
@@ -187,7 +187,7 @@ Now, let's train GPT-2 using the original data. Simply training GPT-2 would take
 
 The training structure is as follows. The overall structure uses a supervised learning approach that trains on input and output text pairs, teaching the model to produce the corresponding output when given an input.
 
-![Learning phase and generation phase](/images/gpt2b17.png)  
+![Learning phase and generation phase](/images/gpt2b17.webp)  
 *Learning phase and generation phase*
 
 In the learning phase, the pre-trained LLM's parameters are frozen while only the LoRA adapter's parameters are updated during training. At this time, the input and output texts are processed from pre-prepared map data.
@@ -234,7 +234,7 @@ _....g.
 
 The figure below is a visualization of the above map data.
 
-![](/images/gpt2b18.png)
+![](/images/gpt2b18.webp)
 
 A notable point in this process is that solution information is not included in the input. This was also the case when creating Sokoban maps in the original paper—even without including solution information, the LLM consistently produces solvable maps with solutions as it continues to learn.
 
@@ -248,7 +248,7 @@ python train_simple.py model=gpt2 lora=True exp_name=no_gimmick num_train_steps=
 
 Once training starts, it will complete in a few minutes to tens of minutes depending on your GPU. Every 1,000 train steps, you can verify that training is progressing well by checking the output results for sample inputs.
 
-![Checking output with sample input during LLM training](/images/gpt2b19.png)  
+![Checking output with sample input during LLM training](/images/gpt2b19.webp)  
 *Checking output with sample input during LLM training*
 
 Novel, Valid, and Accurate displayed below the sample output have the following meanings:
@@ -300,7 +300,7 @@ python train_simple.py model=gpt2-xl lora=True exp_name=no_gimmick num_train_ste
 
 The gpt2-xl model is about 6.43GB in size, so if you're running it for the first time, you'll need some time to download the model.
 
-![Downloading the gpt2-xl model](/images/gpt2b20.png)  
+![Downloading the gpt2-xl model](/images/gpt2b20.webp)  
 *Downloading the gpt2-xl model*
 
 After the model is downloaded, training begins. While the base model failed to generate proper maps, gpt2-xl can generate plausible maps like the one below.
@@ -339,15 +339,15 @@ _.......
 
 This map is novel and has a solution, but there's an issue that the grid size came out as 8x11 instead of 11x10. Still, this is a map that can be used in the game.
 
-![Visualization and solution of a map generated by gpt2-xl](/images/gpt2b21.png)  
+![Visualization and solution of a map generated by gpt2-xl](/images/gpt2b21.webp)  
 *Visualization and solution of a map generated by gpt2-xl*
 
-![The map generated by gpt2-xl placed in the actual game. Empty spaces inside and outside the game area are filled with decorative elements (deco)](/images/gpt2b22.png)  
+![The map generated by gpt2-xl placed in the actual game. Empty spaces inside and outside the game area are filled with decorative elements (deco)](/images/gpt2b22.webp)  
 *The map generated by gpt2-xl placed in the actual game. Empty spaces inside and outside the game area are filled with decorative elements (deco)*
 
 If you change one tile near the goal point in the above map from ground to empty space, it will fail to find a solution.
 
-![Changing one tile near the goal point to empty space in the map](/images/gpt2b23.png)  
+![Changing one tile near the goal point to empty space in the map](/images/gpt2b23.webp)  
 *Changing one tile near the goal point to empty space in the map*
 
 Now, by changing the experiment name to glass, we can verify whether the LLM can learn and generate maps with gimmicks as well. Enter the following command to start training.
@@ -386,10 +386,10 @@ _..*..__
   valid: True
 ```
 
-![Visualization and solution of a glass map generated by gpt2-xl](/images/gpt2b24.png)  
+![Visualization and solution of a glass map generated by gpt2-xl](/images/gpt2b24.webp)  
 *Visualization and solution of a glass map generated by gpt2-xl*
 
-![The map generated by gpt2-xl placed in the actual game. The glass gimmick is represented with tiles that look fragile](/images/gpt2b25.png)  
+![The map generated by gpt2-xl placed in the actual game. The glass gimmick is represented with tiles that look fragile](/images/gpt2b25.webp)  
 *The map generated by gpt2-xl placed in the actual game. The glass gimmick is represented with tiles that look fragile*
 
 

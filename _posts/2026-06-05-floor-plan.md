@@ -2,7 +2,7 @@
 layout: post
 title: "🏠Floor Plan"
 categories: game
-image: /images/floor-plan.png
+image: /images/floor-plan.webp
 excerpt: A clean logic puzzle about rooms and rules.
 links:
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.floorplan" }

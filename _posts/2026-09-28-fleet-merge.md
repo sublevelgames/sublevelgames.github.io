@@ -2,7 +2,7 @@
 layout: post
 title: "🚀Fleet Merge: Radar Command"
 categories: game
-image: /images/fleet-merge.jpg
+image: /images/fleet-merge.webp
 excerpt: Command a fleet of starships in this merge auto-battler.
 links:
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.fleetmerge" }

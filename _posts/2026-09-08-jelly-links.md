@@ -3,7 +3,7 @@ layout: post
 title: "Jelly Links"
 icon: jelly
 categories: game
-image: /images/jelly-links.png
+image: /images/jelly-links.webp
 excerpt: sudoku + stream 
 links:
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.jellylinks" }

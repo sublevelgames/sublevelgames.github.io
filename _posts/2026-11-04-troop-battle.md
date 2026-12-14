@@ -2,7 +2,7 @@
 layout: post
 title: "⚔️Troop Battle"
 categories: game
-image: /images/troop-battle.png
+image: /images/troop-battle.webp
 excerpt: Lead a broken army home through 10 stages of undead.
 links:
   - { platform: itchio, url: "https://sublevelgames.itch.io/troop-battle" }
