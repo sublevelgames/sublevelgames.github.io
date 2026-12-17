@@ -13,6 +13,8 @@ To provide and improve our Services, we may collect the following types of infor
 
 The information we collect is used to operate, maintain, and enhance the Services, provide customer support, and comply with legal obligations.
 
+We may also publish aggregate statistics computed from this information, such as the number of games won and lost at each difficulty level, in research papers or reports. Such statistics are totals over many players and never include your nickname, identifier, or any record that could identify you.
+
 ### Information Visible to Other Players
 
 Some of our games have leaderboards. Where a game does, the **nickname and country flag you choose, together with your score, are shown publicly to other players**. Do not enter your real name, email address, or any other information you do not want to be public. You can change your nickname at any time in the game.
@@ -76,4 +78,4 @@ If you have any questions or concerns about this Privacy Policy or our practices
 
 ---
 
-*Last updated: December 7, 2026*
+*Last updated: December 17, 2026*
