@@ -6,6 +6,7 @@ image: /images/the-last-wall.webp
 excerpt: Hold the last castle wall against an endless night siege.
 pitch: Your ballista fires on its own. Tap to focus, upgrade fast, and outlast a Warlord who learns from you.
 links:
+  - { platform: playgama, url: "https://playgama.com/game/the-last-wall" }
   - { platform: getjar, url: "https://getjar.com/games/strategy/the-last-wall" }
 tags: ["📱Mobile", "🌐Web", "🛡️Defense", "📈Idle", "♟️Strategy"]
 colors: ["danger", "primary", "info", "info", "info"]
