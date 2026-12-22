@@ -3,10 +3,17 @@ layout: default
 ---
 
 <div class="home py-4 py-md-5">
-  <h1 class="page-title">Posts tagged: {{ page.tag }}</h1>
+  {% assign tag_without_emoji = page.tag | slice: 1, page.tag.size %}
+  {% assign game_count = 0 %}
+  {% for post in site.posts %}
+    {% for post_tag in post.tags %}
+      {% assign post_tag_without_emoji = post_tag | slice: 1, post_tag.size %}
+      {% if post_tag_without_emoji == tag_without_emoji %}{% assign game_count = game_count | plus: 1 %}{% endif %}
+    {% endfor %}
+  {% endfor %}
+  <h1 class="page-title">Posts tagged: {{ page.tag }} <small class="game-count">{{ game_count }} {% if game_count == 1 %}game{% else %}games{% endif %}</small></h1>
   
   <div class="row">
-    {% assign tag_without_emoji = page.tag | slice: 1, page.tag.size %}
     {% for post in site.posts %}
       {% for post_tag in post.tags %}
         {% assign post_tag_without_emoji = post_tag | slice: 1, post_tag.size %}

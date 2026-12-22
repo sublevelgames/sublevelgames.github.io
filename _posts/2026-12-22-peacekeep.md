@@ -7,8 +7,8 @@ excerpt: A medieval logic puzzle where allies attack like chess pieces.
 pitch: Place one ally in each land. They attack like chess pieces, but never each other.
 links:
   - { platform: getjar, url: "https://getjar.com/games/strategy/peacekeep" }
-tags: ["📱Mobile", "🌐Web", "🧩Puzzle", "🏁Chess", "🧠Logic"]
-colors: ["danger", "primary", "info", "info", "info"]
+tags: ["📱Mobile", "🌐Web", "🧩Puzzle", "🔢Sudoku", "🏁Chess", "🧠Logic"]
+colors: ["danger", "primary", "info", "info", "info", "info"]
 comments: false
 ---
 Peacekeep is a chess logic puzzle set in a castle courtyard split into colored lands. Place exactly one ally in each land, but no ally may attack another.

@@ -27,6 +27,15 @@
   }
 }
 
+// 태그·플랫폼 페이지 제목 아래 게임 개수
+.page-title .game-count {
+  display: block;
+  margin-top: 8px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #6c757d;
+}
+
 // Platforms collection page styling
 .platforms-container {
   display: flex;

@@ -4,7 +4,12 @@ layout: default
 
 <div class="home py-4 py-md-5">
   {% assign pd = site.data.platforms[page.key] %}
-  <h1 class="page-title">Games on {% if pd.img %}{% include platform-icon.html pd=pd %}{{ page.platform | slice: 1, page.platform.size | remove: "️" }}{% else %}{{ page.platform }}{% endif %}</h1>
+  {% assign game_count = 0 %}
+  {% for post in site.posts %}
+    {% assign hit = post.links | where: "platform", page.key | first %}
+    {% if hit %}{% assign game_count = game_count | plus: 1 %}{% endif %}
+  {% endfor %}
+  <h1 class="page-title">Games on {% if pd.img %}{% include platform-icon.html pd=pd %}{{ page.platform | slice: 1, page.platform.size | remove: "️" }}{% else %}{{ page.platform }}{% endif %} <small class="game-count">{{ game_count }} {% if game_count == 1 %}game{% else %}games{% endif %}</small></h1>
   
   <div class="row">
     {% for post in site.posts %}
