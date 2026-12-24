@@ -60,6 +60,10 @@ We process requests within **7 business days** and confirm by email.
 | First-win records per opponent | Server | **Deleted** (the total counts stay) |
 | Letter games you posted that nobody accepted | Server | **Deleted** |
 | Letter games with another player (in progress or finished) | Server | **Your name and face are removed**; the moves stay because the game is also the other player's record |
+| Board posts (including attached game records) and comments | Server | **Deleted**; replies under your posts are deleted with them |
+| Likes and reports you made on the board, and the times you last posted | Server | **Deleted** (the counts stay) |
+| Live match rating and rank | Server | **Deleted** |
+| Finished live matches | Server | **Your name is removed**; the moves stay because the game is also the other player's record |
 | Purchase records (order number, product, price) | Server | **Kept for 5 years** as required by Korean e-commerce law, with the link to your account removed |
 | Sign-in identifier (anonymous, and the linked Google account if any) | Authentication | **Deleted** |
 | Daily totals (number of players, ads shown, first wins per opponent) | Server statistics | Kept — these are counts with no link to you |

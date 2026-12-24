@@ -1,6 +1,6 @@
 # 서비스 이용약관
 
-**최종 업데이트: 2026년 11월 6일**
+**최종 업데이트: 2026년 12월 24일**
 
 ## 1. 약관의 동의
 
@@ -22,9 +22,18 @@
 - 치트, 자동화 도구 또는 기타 부정한 방법으로 게임 데이터를 추출하거나 기록·순위를 조작하지 않습니다
 - 다른 이용자를 존중합니다
 
-## 5. 닉네임 및 리더보드
+## 5. 닉네임, 리더보드 및 이용자 게시물
 
 일부 게임에서는 닉네임과 국가 깃발을 정할 수 있으며, 리더보드가 있는 게임에서는 이 정보가 점수와 함께 다른 이용자에게 공개됩니다. 실명이나 연락처 등 개인정보, 타인의 권리를 침해하는 표현, 욕설·혐오·음란 표현이 담긴 닉네임은 사용할 수 없습니다. 당사는 이를 위반한 닉네임이나 부정한 방법으로 얻은 기록을 변경하거나 삭제할 수 있습니다.
+
+일부 게임에서는 게시판 글, 댓글, 채팅, 기보 공유 등(이하 "게시물")을 올릴 수 있으며, 게시물은 닉네임, 급수 등과 함께 다른 이용자에게 공개됩니다. 다음 내용은 올릴 수 없습니다:
+- 욕설, 비방, 괴롭힘, 협박, 차별·혐오 표현
+- 음란물, 아동을 성적으로 다루는 내용, 폭력을 부추기는 내용
+- 본인 또는 타인의 전화번호, 주소, 계정 등 개인정보
+- 광고, 도배, 사기, 외부 링크 유도
+- 타인의 저작권 등 권리를 침해하거나 법률을 위반하는 내용
+
+게임 안에서 게시물을 신고하거나 특정 이용자의 게시물을 보이지 않게 할 수 있습니다. 당사는 신고를 검토하며, 위 내용을 위반한 게시물을 숨기거나 삭제하고 작성자의 글쓰기를 제한할 수 있습니다. 게시물의 권리는 작성자에게 있으며, 작성자는 당사가 게임 안에서 게시물을 저장하고 다른 이용자에게 보여 주는 데 필요한 범위의 이용을 허락합니다. 게시물에 대한 책임은 작성자에게 있습니다.
 
 ## 6. 지적 재산권
 
@@ -64,7 +73,7 @@
 
 ## 15. 이용 제한 및 해지
 
-귀하가 본 약관을 중대하게 위반한 경우(해킹, 기록 조작 등), 당사는 게임 또는 리더보드·클라우드 저장 등 일부 기능의 이용을 제한하거나 중단할 수 있습니다. 귀하는 언제든지 게임을 삭제하여 이용을 종료할 수 있으며, 서버에 저장된 데이터의 삭제는 [연락처 페이지](/contact/)의 안내에 따라 요청할 수 있습니다.
+귀하가 본 약관을 중대하게 위반한 경우(해킹, 기록 조작 등), 당사는 게임 또는 리더보드·클라우드 저장·글쓰기 등 일부 기능의 이용을 제한하거나 중단할 수 있습니다. 귀하는 언제든지 게임을 삭제하여 이용을 종료할 수 있으며, 서버에 저장된 데이터의 삭제는 [연락처 페이지](/contact/)의 안내에 따라 요청할 수 있습니다.
 
 ## 16. 아동의 개인정보 보호
 
@@ -93,7 +102,7 @@
 
 # Terms of Service
 
-**Last Updated: November 6, 2026**
+**Last Updated: December 24, 2026**
 
 ## 1. Acceptance of Terms
 
@@ -115,9 +124,18 @@ You agree to:
 - Not use cheats, automated tools, or other illegitimate means to extract game data or manipulate records or rankings
 - Respect other players
 
-## 5. Nicknames and Leaderboards
+## 5. Nicknames, Leaderboards, and User Posts
 
 In some Games you may choose a nickname and a country flag. In Games with leaderboards, this information is shown publicly to other players together with your score. You may not use a nickname that contains personal information such as your real name or contact details, infringes the rights of others, or contains profanity, hate speech, or obscene content. We may change or remove nicknames that violate this section, and records obtained by illegitimate means.
+
+Some Games let you post content such as board posts, comments, chat messages, and shared game records ("Posts"). Posts are shown publicly to other players together with your nickname and rank. You may not post:
+- Profanity, insults, harassment, threats, or discriminatory or hateful content
+- Sexual content, any content that sexualizes minors, or content that incites violence
+- Personal information such as phone numbers, addresses, or accounts, whether yours or someone else's
+- Advertising, spam, scams, or content that leads to external links
+- Content that infringes copyright or other rights, or that violates the law
+
+You can report Posts and hide another player's Posts inside the Game. We review reports, and we may hide or remove Posts that violate this section and restrict the author from posting. You keep the rights to your Posts, and you allow us to store them and show them to other players as needed to operate the Game. You are responsible for what you post.
 
 ## 6. Intellectual Property
 
@@ -157,7 +175,7 @@ We may modify these Terms. Modified Terms will be posted on this page and the "L
 
 ## 15. Restriction and Termination
 
-If you materially violate these Terms (for example, by hacking or manipulating records), we may restrict or suspend your access to the Games or to certain features such as leaderboards and cloud saves. You may stop using the Games at any time by deleting them, and you may request deletion of data stored on our servers as described on our [Contact page](/contact/).
+If you materially violate these Terms (for example, by hacking or manipulating records), we may restrict or suspend your access to the Games or to certain features such as leaderboards, cloud saves, and posting. You may stop using the Games at any time by deleting them, and you may request deletion of data stored on our servers as described on our [Contact page](/contact/).
 
 ## 16. Children's Privacy
 

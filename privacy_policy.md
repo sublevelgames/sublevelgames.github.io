@@ -19,6 +19,8 @@ We may also publish aggregate statistics computed from this information, such as
 
 Some of our games have leaderboards. Where a game does, the **nickname and country flag you choose, together with your score, are shown publicly to other players**. Do not enter your real name, email address, or any other information you do not want to be public. You can change your nickname at any time in the game.
 
+Some of our games also let you write posts, comments, or chat messages, or share game records. **What you write is shown publicly to other players together with your nickname and rank.** We store it to operate the feature and to review reports. You can delete your own posts and comments in the game, and you can ask us to delete all of them as described below.
+
 ## Third-Party Service Providers
 
 We may use third-party service providers for the following purposes:
