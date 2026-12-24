@@ -54,6 +54,7 @@ We process requests within **7 business days** and confirm by email.
 | Name, rank, stars, face, frame, icon, platform | Hall of Fame profile | **Deleted** |
 | Cloud save (progress, coins, cosmetics, records) | Cloud save | **Deleted** |
 | Deep analysis backups (game records and analysis you unlocked with tickets, app only) | Cloud save | **Deleted** |
+| Game records of matches against dan-level masters (last 50 games, with time per move and undo/hint counts) | Cloud save | **Deleted** |
 | Daily activity record (version, language, play counts) | Server | **Deleted** |
 | Notification token | Server | **Deleted** |
 | First-win records per opponent | Server | **Deleted** (the total counts stay) |
@@ -78,7 +79,7 @@ On the web versions (Playgama and others), the portal may keep its own copy of y
 
 영업일 기준 **7일 안에** 처리하고 메일로 알려 드립니다.
 
-- **지워지는 것**: 명예의 전당 프로필, 클라우드 세이브(진행·엽전·꾸미기·기록), 분석권으로 연 정밀 분석 백업(앱), 접속 기록, 알림 토큰, 사범별 처음 이긴 기록, 아무도 받지 않은 내 편지 도전장, 로그인 계정(익명 + 연결한 구글 계정)
+- **지워지는 것**: 명예의 전당 프로필, 클라우드 세이브(진행·엽전·꾸미기·기록), 분석권으로 연 정밀 분석 백업(앱), 유단자 사범과 둔 최근 50판 기보(수마다 걸린 시간·무르기·힌트 수 포함), 접속 기록, 알림 토큰, 사범별 처음 이긴 기록, 아무도 받지 않은 내 편지 도전장, 로그인 계정(익명 + 연결한 구글 계정)
 - **이름만 지워지는 것**: 상대와 둔 편지 대국. 상대의 기록이기도 해서 수는 남고 내 이름과 얼굴만 지워집니다.
 - **남는 것**: 결제 기록(주문번호·상품·금액)은 전자상거래법에 따라 5년 보관하되 계정과의 연결은 끊습니다. 사람을 알아볼 수 없는 집계(하루 접속자 수 등)도 남습니다.
 - 웹 버전(Playgama 등)은 포털이 자체 저장소에 진행 사본을 둘 수 있습니다. 그 사본은 해당 포털 계정에서 지워 주세요. 기기에 남은 진행은 앱을 지우거나 **설정 → 구글 계정 → 로그아웃**으로 지울 수 있습니다.
