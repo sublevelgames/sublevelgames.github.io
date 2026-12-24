@@ -61,6 +61,7 @@ We process requests within **7 business days** and confirm by email.
 | Letter games you posted that nobody accepted | Server | **Deleted** |
 | Letter games with another player (in progress or finished) | Server | **Your name and face are removed**; the moves stay because the game is also the other player's record |
 | Board posts (including attached game records) and comments | Server | **Deleted**; replies under your posts are deleted with them |
+| Chat messages | Server | Disappear by themselves within 24 hours. A message that was reported is kept for up to 30 days for review; on request it is **deleted** |
 | Likes and reports you made on the board, and the times you last posted | Server | **Deleted** (the counts stay) |
 | Live match rating and rank | Server | **Deleted** |
 | Finished live matches | Server | **Your name is removed**; the moves stay because the game is also the other player's record |
