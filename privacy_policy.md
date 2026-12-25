@@ -9,7 +9,7 @@ To provide and improve our Services, we may collect the following types of infor
 - **Personal Information**: Information you provide directly, such as your name, email address, or other contact details.
 - **Device Information**: Automatically collected data such as your IP address, device type, operating system version, advertising identifiers, and other technical details.
 - **Usage Data**: Information about how you interact with our Services, including playtime, preferences, and in-game activity.
-- **Profile and Progress Data**: In some of our games you may choose a nickname and a country flag, and your game progress may be saved to the cloud so it survives reinstalling. These games sign you in with an anonymous identifier — we never ask for an email address or password.
+- **Profile and Progress Data**: In some of our games you may choose a nickname and a country flag, and your game progress may be saved to the cloud so it survives reinstalling. These games sign you in with an anonymous identifier — we never ask for an email address or password. Some Android apps also let you link a Google account if you want to (see Google Sign-In below).
 
 The information we collect is used to operate, maintain, and enhance the Services, provide customer support, and comply with legal obligations.
 
@@ -34,6 +34,9 @@ These third parties may have access to your personal information but only to per
 - **GameAnalytics** — gameplay analytics. [Privacy policy](https://gameanalytics.com/privacy/)
 - **Google AdMob** — advertising. Collects advertising identifiers, IP address, app interactions, and diagnostic information. [Privacy policy](https://policies.google.com/privacy) · [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites)
 - **Firebase (Authentication, Cloud Firestore)** — anonymous sign-in, cloud saves, and leaderboards. [Privacy and security in Firebase](https://firebase.google.com/support/privacy)
+- **Firebase Analytics (Google Analytics)** (some Android apps) — measures installs, app use, and advertising performance. Collects an app-instance identifier, the advertising identifier where available, device information, approximate location derived from the IP address, and app events. We do not send your nickname, email address, or in-game ID to it. [Privacy and security in Firebase](https://firebase.google.com/support/privacy)
+- **Firebase Cloud Messaging** (some Android apps) — delivers notifications. If you turn notifications on, we store a notification token for your device so we can tell you, for example, that an opponent has moved. You can turn notifications off in the game or in your device settings. [Privacy and security in Firebase](https://firebase.google.com/support/privacy)
+- **Cloudflare** — runs our servers for live matches, chat, notifications, and purchase verification. It processes your IP address to connect you, along with your nickname, moves, and chat messages. [Privacy policy](https://www.cloudflare.com/privacypolicy/)
 - **Google Sign-In** (optional, Android apps only) — lets you link a Google account so your progress follows you to a new device. We receive your Google account's email address and a sign-in identifier through Firebase Authentication; we do not use them for anything else. You can log out of it in the game at any time, and request deletion of the account from inside the game or on our [Contact page](/contact/).
 - **Google Play Billing** — in-app purchases. Payment details are handled by Google and never reach our servers. [Privacy policy](https://policies.google.com/privacy)
 
@@ -80,4 +83,4 @@ If you have any questions or concerns about this Privacy Policy or our practices
 
 ---
 
-*Last updated: December 17, 2026*
+*Last updated: December 26, 2026*
