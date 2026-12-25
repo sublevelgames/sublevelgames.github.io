@@ -8,6 +8,7 @@ links:
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.neonbreaker" }
   - { platform: toss, url: "https://minion.toss.im/JLJv5IeA" }
   - { platform: playgama, url: "https://playgama.com/game/neon-breaker?clid=p_a9f58a80-a7d9-448a-9f29-ea6c123ff83b" }
+  - { platform: jogos, url: "https://www.jogos.com/en/game/neon-breaker/" }
 tags: ["📱Mobile", "🌐Web", "🚀Space", "🔫Shooting", "🕹️Arcade", "🎲Roguelike"]
 colors: ["danger", "primary", "info", "info", "info", "info"]
 comments: false
