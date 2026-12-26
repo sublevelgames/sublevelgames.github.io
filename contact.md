@@ -57,11 +57,12 @@ We process requests within **7 business days** and confirm by email.
 | Game records of matches against dan-level masters (last 50 games, with time per move and undo/hint counts) | Cloud save | **Deleted** |
 | Daily activity record (version, language, play counts) | Server | **Deleted** |
 | Notification token | Server | **Deleted** |
+| Messages and gifts sent to you personally (in-game mailbox) | Server | **Deleted** |
 | First-win records per opponent | Server | **Deleted** (the total counts stay) |
 | Letter games you posted that nobody accepted | Server | **Deleted** |
 | Letter games with another player (in progress or finished) | Server | **Your name and face are removed**; the moves stay because the game is also the other player's record |
 | Board posts (including attached game records) and comments | Server | **Deleted**; replies under your posts are deleted with them |
-| Chat messages | Server | Disappear by themselves within 24 hours. A message that was reported is kept for up to 30 days for review; on request it is **deleted** |
+| Chat messages | Server | **Deleted**. Otherwise only the latest 100 messages in each room are kept, for up to 30 days. A message that was reported is kept for up to 30 days for review; on request it is **deleted** |
 | Likes and reports you made on the board, and the times you last posted | Server | **Deleted** (the counts stay) |
 | Live match rating and rank | Server | **Deleted** |
 | Finished live matches | Server | **Your name is removed**; the moves stay because the game is also the other player's record |
