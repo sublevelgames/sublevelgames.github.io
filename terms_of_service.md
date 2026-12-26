@@ -1,6 +1,6 @@
 # 서비스 이용약관
 
-**최종 업데이트: 2026년 12월 24일**
+**최종 업데이트: 2026년 12월 26일**
 
 ## 1. 약관의 동의
 
@@ -26,14 +26,14 @@
 
 일부 게임에서는 닉네임과 국가 깃발을 정할 수 있으며, 리더보드가 있는 게임에서는 이 정보가 점수와 함께 다른 이용자에게 공개됩니다. 실명이나 연락처 등 개인정보, 타인의 권리를 침해하는 표현, 욕설·혐오·음란 표현이 담긴 닉네임은 사용할 수 없습니다. 당사는 이를 위반한 닉네임이나 부정한 방법으로 얻은 기록을 변경하거나 삭제할 수 있습니다.
 
-일부 게임에서는 게시판 글, 댓글, 채팅, 기보 공유 등(이하 "게시물")을 올릴 수 있으며, 게시물은 닉네임, 급수 등과 함께 다른 이용자에게 공개됩니다. 다음 내용은 올릴 수 없습니다:
+일부 게임에서는 게시판 글, 댓글, 채팅, 기보 공유 등(이하 "게시물")을 올릴 수 있으며, 게시물은 닉네임, 국가 깃발, 급수나 최고 기록 등과 함께 다른 이용자에게 공개됩니다. 다음 내용은 올릴 수 없습니다:
 - 욕설, 비방, 괴롭힘, 협박, 차별·혐오 표현
 - 음란물, 아동을 성적으로 다루는 내용, 폭력을 부추기는 내용
 - 본인 또는 타인의 전화번호, 주소, 계정 등 개인정보
 - 광고, 도배, 사기, 외부 링크 유도
 - 타인의 저작권 등 권리를 침해하거나 법률을 위반하는 내용
 
-게임 안에서 게시물을 신고하거나 특정 이용자의 게시물을 보이지 않게 할 수 있습니다. 당사는 신고를 검토하며, 위 내용을 위반한 게시물을 숨기거나 삭제하고 작성자의 글쓰기를 제한할 수 있습니다. 게시물의 권리는 작성자에게 있으며, 작성자는 당사가 게임 안에서 게시물을 저장하고 다른 이용자에게 보여 주는 데 필요한 범위의 이용을 허락합니다. 게시물에 대한 책임은 작성자에게 있습니다.
+게임 안에서 게시물을 신고하거나 특정 이용자의 게시물을 보이지 않게 할 수 있습니다. 여러 이용자가 신고한 게시물은 검토 전에 자동으로 숨겨질 수 있습니다. 당사는 신고를 검토하며, 위 내용을 위반한 게시물을 숨기거나 삭제하고 작성자의 글쓰기를 제한할 수 있습니다. 게시물의 권리는 작성자에게 있으며, 작성자는 당사가 게임 안에서 게시물을 저장하고 다른 이용자에게 보여 주는 데 필요한 범위의 이용을 허락합니다. 게시물에 대한 책임은 작성자에게 있습니다.
 
 ## 6. 지적 재산권
 
@@ -102,7 +102,7 @@
 
 # Terms of Service
 
-**Last Updated: December 24, 2026**
+**Last Updated: December 26, 2026**
 
 ## 1. Acceptance of Terms
 
@@ -128,14 +128,14 @@ You agree to:
 
 In some Games you may choose a nickname and a country flag. In Games with leaderboards, this information is shown publicly to other players together with your score. You may not use a nickname that contains personal information such as your real name or contact details, infringes the rights of others, or contains profanity, hate speech, or obscene content. We may change or remove nicknames that violate this section, and records obtained by illegitimate means.
 
-Some Games let you post content such as board posts, comments, chat messages, and shared game records ("Posts"). Posts are shown publicly to other players together with your nickname and rank. You may not post:
+Some Games let you post content such as board posts, comments, chat messages, and shared game records ("Posts"). Posts are shown publicly to other players together with your nickname, country flag, and rank or best record. You may not post:
 - Profanity, insults, harassment, threats, or discriminatory or hateful content
 - Sexual content, any content that sexualizes minors, or content that incites violence
 - Personal information such as phone numbers, addresses, or accounts, whether yours or someone else's
 - Advertising, spam, scams, or content that leads to external links
 - Content that infringes copyright or other rights, or that violates the law
 
-You can report Posts and hide another player's Posts inside the Game. We review reports, and we may hide or remove Posts that violate this section and restrict the author from posting. You keep the rights to your Posts, and you allow us to store them and show them to other players as needed to operate the Game. You are responsible for what you post.
+You can report Posts and hide another player's Posts inside the Game. Posts reported by several players may be hidden automatically before we review them. We review reports, and we may hide or remove Posts that violate this section and restrict the author from posting. You keep the rights to your Posts, and you allow us to store them and show them to other players as needed to operate the Game. You are responsible for what you post.
 
 ## 6. Intellectual Property
 

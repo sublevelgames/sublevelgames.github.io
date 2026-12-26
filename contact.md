@@ -92,6 +92,53 @@ On the web versions (Playgama and others), the portal may keep its own copy of y
 
 ---
 
+## Gacha Hero — Account and Data Deletion {#gacha-hero}
+
+**App**: Gacha Hero  **Developer**: sublevelgames
+
+### How to request deletion
+
+1. Send an email to **contact@sublevelgames.com** (or sublevelgames@gmail.com)
+2. Subject: **Gacha Hero Data Deletion Request**
+3. Include your in-game **name** (for example `Player1a2b3c`, shown in **Settings → Profile**), the **flag** you selected, and your **best floor**, so we can find your record.
+   If you linked a Google account, you can send the request from that Google email address instead.
+
+We process requests within **7 business days** and confirm by email.
+
+### What is deleted
+
+| Data | Where | On request |
+|---|---|---|
+| Cloud save (progress, heroes, pets, relics, currency, nickname, flag) | Cloud save | **Deleted** |
+| Leaderboard entries (best floor, weekly climb, dungeon, weekly dungeon, with your nickname, flag, and top heroes) | Public leaderboards | **Deleted** |
+| Arena entry (rating, wins and losses, team, pets, nickname, flag) | Public leaderboard and opponent list | **Deleted** |
+| Daily activity record (platform, version, language, progress, play and ad counts) | Server | **Deleted** |
+| Chat messages, and the reports you made | Server | **Deleted**. Otherwise only the latest 100 messages are kept, for up to 30 days. A message that was reported is kept for up to 30 days for review; on request it is **deleted** |
+| A block on writing in chat, if you broke the chat rules | Server | Kept until the block ends, with your anonymous identifier only |
+| Sign-in identifier (anonymous, and the linked Google account if any) | Authentication | **Deleted** |
+| Purchase receipts | Google Play | Retained by Google — see Google's policy. Our servers do not store them |
+| Total number of players | Server statistics | Kept — this is a count with no link to you |
+| Advertising and analytics events (AdMob, GameAnalytics, Firebase Analytics) | Third-party services | Not linked to your nickname. Reset or delete your Android advertising ID in **Settings → Privacy → Ads** to stop further association. |
+
+You can delete your own chat messages at any time: tap the message in the chat and choose **Delete**.
+
+Deleting data on our servers does not remove the game's local save on your device. Uninstall the app, or use **Sign out** in **Settings** if you linked a Google account, to clear it.
+
+### 한국어 안내
+
+1. **contact@sublevelgames.com** (또는 sublevelgames@gmail.com)으로 메일을 보내 주세요.
+2. 제목: **가챠 히어로 데이터 삭제 요청**
+3. 게임 안 **이름**(예: `Player1a2b3c`, **설정 → 프로필**에 보여요), 고른 **국기**, **최고 층**을 적어 주세요. 구글 계정을 연결했다면 그 구글 메일 주소로 보내 주셔도 됩니다.
+
+영업일 기준 **7일 안에** 처리하고 메일로 알려 드립니다.
+
+- **지워지는 것**: 클라우드 세이브(진행·영웅·펫·유물·재화·이름·국기), 랭킹 기록(최고 층·이번 주 상승·던전·주간 도전 던전), 결투장 기록(점수·승패·팀·펫), 접속 기록, 채팅 글과 내가 한 신고, 로그인 계정(익명 + 연결한 구글 계정)
+- **채팅 글**: 요청하지 않아도 최근 100개만, 길어야 30일 동안 보관합니다. 신고된 글은 확인을 위해 최대 30일 보관하며, 요청하면 함께 지웁니다. 내 글은 채팅에서 글을 눌러 직접 지울 수도 있습니다.
+- **남는 것**: 결제 영수증은 구글이 보관하며 당사 서버에는 저장하지 않습니다. 채팅 규칙을 어겨 쓰기가 막힌 경우, 그 기간이 끝날 때까지 막은 기록이 익명 식별자로만 남습니다. 전체 유저 수처럼 사람을 알아볼 수 없는 집계도 남습니다.
+- 기기에 남은 진행은 앱을 지우면 없어집니다. 구글 계정을 연결했다면 **설정 → 로그아웃**으로도 지울 수 있습니다.
+
+---
+
 ## Line Sudoku Support
 
 ### Account Deletion Request
