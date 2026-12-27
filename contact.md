@@ -38,14 +38,16 @@ Deleting data on our servers does not remove the game's local save on your devic
 
 ### How to request deletion
 
-In the app, **Settings → Google account → Request account deletion** opens this page.
+**In the app (version 1.7.7 or later):** open **Settings → Google account → Delete account** and confirm. Your account and data are erased for good **30 days** later. Until then you can open the app and cancel.
+
+**By email (web versions, older app versions, or if you no longer have the app):**
 
 1. Send an email to **contact@sublevelgames.com** (or sublevelgames@gmail.com)
 2. Subject: **Janggi 9 Dan Data Deletion Request**
 3. Include the **ID** shown at the bottom of the Settings window (for example `ID abc123…`), or your in-game **name**.
    If you linked a Google account, you can send the request from that Google email address instead.
 
-We process requests within **7 business days** and confirm by email.
+We process email requests within **7 business days** and confirm by email.
 
 ### What is deleted
 
@@ -67,6 +69,7 @@ We process requests within **7 business days** and confirm by email.
 | Live match rating and rank | Server | **Deleted** |
 | Finished live matches | Server | **Your name is removed**; the moves stay because the game is also the other player's record |
 | Purchase records (order number, product, price) | Server | **Kept for 5 years** as required by Korean e-commerce law, with the link to your account removed |
+| The deletion request itself (time and platform) | Server | **Deleted** once the deletion is complete |
 | Sign-in identifier (anonymous, and the linked Google account if any) | Authentication | **Deleted** |
 | Daily totals (number of players, ads shown, first wins per opponent) | Server statistics | Kept — these are counts with no link to you |
 | Advertising and analytics events (AdMob, GameAnalytics) | Third-party services | Not linked to your name. Reset or delete your Android advertising ID in **Settings → Privacy → Ads** to stop further association. |
@@ -77,7 +80,9 @@ On the web versions (Playgama and others), the portal may keep its own copy of y
 
 ### 한국어 안내
 
-게임의 **설정 → 구글 계정 → 계정 삭제 요청**을 누르면 이 페이지가 열립니다.
+**앱에서(1.7.7 이상)**: **설정 → 구글 계정 → 계정 삭제**에서 신청하면 **30일 뒤** 완전히 지워집니다. 그 전에는 앱을 켜서 취소할 수 있습니다.
+
+**메일로(웹 버전, 예전 앱, 앱을 이미 지운 경우)**:
 
 1. **contact@sublevelgames.com** (또는 sublevelgames@gmail.com)으로 메일을 보내 주세요.
 2. 제목: **장기 9단 계정 삭제 요청**
