@@ -6,6 +6,7 @@ image: /images/peacekeep.webp
 excerpt: A medieval logic puzzle where allies attack like chess pieces.
 pitch: Place one ally in each land. They attack like chess pieces, but never each other.
 links:
+  - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.peacekeep" }
   - { platform: getjar, url: "https://getjar.com/games/strategy/peacekeep" }
 tags: ["📱Mobile", "🌐Web", "🧩Puzzle", "🔢Sudoku", "🏁Chess", "🧠Logic"]
 colors: ["danger", "primary", "info", "info", "info", "info"]
