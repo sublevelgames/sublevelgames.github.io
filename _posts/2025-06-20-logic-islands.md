@@ -3,7 +3,8 @@ layout: post
 title: "🏝️Logic Islands"
 categories: game
 image: /images/logic-islands.webp
-excerpt: Nurikabe-like grid puzzle
+excerpt: Nurikabe-style logic puzzles in an alchemist's study.
+pitch: Paint every cell as land or sea. 14 chapters, one new rule each, and over 1,000 puzzles with exactly one answer.
 links:
   - { platform: itchio, url: "https://sublevelgames.itch.io/logic-islands" }
   - { platform: gamepix, url: "https://www.gamepix.com/play/logic-islands" }
@@ -13,6 +14,25 @@ links:
 tags: ["🌐Web", "🧩Puzzle", "🖇️Connect", "🏝️Nurikabe"]
 colors: ["primary", "info", "info", "info"]
 comments: false
+screenshots: [/images/logic-islands-1.webp, /images/logic-islands-2.webp, /images/logic-islands-3.webp, /images/logic-islands-4.webp, /images/logic-islands-5.webp]
 ---
+Logic Islands is a Nurikabe-style logic puzzle set in an alchemist's study. Mark every cell as land or sea so each island holds exactly the number on its clue, the sea stays connected, and no 2×2 block of sea appears.
 
-A logic puzzle game inspired by Nurikabe and Islands of Insight. Create islands with exact numbers while keeping walls connected. Navigate through 6 unique worlds with different rulesets - from Classic Nurikabe to advanced mechanics like Yin-Yang connectivity. Each world introduces new challenges with ice blocks, one-way arrows, and special orb mechanics across 240 hand-picked puzzles.
+### HOW IT WORKS
+
+Each of the 14 chapters adds one new rule: sealed islands, odd and even signs, twin pearls, mirror symmetry, sigil shapes, lens sightlines and more. Every rules card shows the rule with a small picture, so you can see what is allowed before you start.
+
+Every board is checked by the generator to have exactly one answer, so you never need to guess.
+
+### FEATURES
+
+- Over 1,000 puzzles across 14 chapters and 56 books
+- Three new daily puzzles every day
+- Two-week events with 20 boards and a new tile set to collect
+- 17 tile sets, from ivory and obsidian to sea glass and meteorite
+- Quests, a daily offering and a Grimoire of chapter medals
+- Mouse or touch controls; mouse wheel or Space switches land and sea
+
+### VERSION 2.0
+
+Version 2.0 is a full rebuild with new art, new rules and new puzzles. Progress from the old version starts again from the first board.
