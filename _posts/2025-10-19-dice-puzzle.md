@@ -9,8 +9,8 @@ links:
   - { platform: toss, url: "https://minion.toss.im/7iLby9Ap" }
   - { platform: reddit, url: "https://www.reddit.com/r/dicepuzzle/" }
   - { platform: getjar, url: "https://getjar.com/games/puzzle/dice-puzzle" }
-tags: ["📱Mobile", "🌐Web", "🧩Puzzle", "📐Math"]
-colors: ["danger", "primary", "info", "info"]
+tags: ["📱Mobile", "🌐Web", "🧩Puzzle", "📐Math", "🧠Logic"]
+colors: ["danger", "primary", "info", "info", "info"]
 comments: false
 ---
 

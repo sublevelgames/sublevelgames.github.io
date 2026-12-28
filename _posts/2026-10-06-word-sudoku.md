@@ -12,8 +12,8 @@ links:
   - { platform: getjar, url: "https://getjar.com/games/puzzle/word-sudoku" }
   - { platform: jogos, url: "https://www.jogos.com/en/game/word-sudoku---wooden-tiles/" }
   - { platform: zokogames, url: "https://www.zokogames.com/game/word-sudoku" }
-tags: ["📱Mobile", "🌐Web", "🧩Puzzle", "🔢Sudoku", "🔤Word"]
-colors: ["danger", "primary", "info", "info", "info"]
+tags: ["📱Mobile", "🌐Web", "🧩Puzzle", "🔢Sudoku", "🔤Word", "☕Cozy"]
+colors: ["danger", "primary", "info", "info", "info", "info"]
 comments: false
 ---
 

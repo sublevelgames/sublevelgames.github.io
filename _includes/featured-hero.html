@@ -10,7 +10,7 @@
     <p class="featured-pitch">{{ p.pitch | default: p.excerpt | strip_html | strip_newlines }}</p>
     {% if p.tags %}
     <div class="game-card-tags">
-      {% for tag in p.tags %}{% assign tag_text = tag | slice: 1, tag.size %}<a href="{{ site.baseurl }}/tags/{{ tag_text | slugify }}/" class="tag-link"><span class="badge badge-{{ p.colors[forloop.index0] }}">{{ tag }}</span></a> {% endfor %}
+      {% for tag in p.tags %}{% assign tag_text = tag | slice: 1, tag.size %}<a href="{{ site.baseurl }}/tags/{{ tag_text | slugify }}/" class="tag-link"><span class="badge badge-{{ p.colors[forloop.index0] }}">{% include tag-label.html tag=tag %}</span></a> {% endfor %}
     </div>
     {% endif %}
     {% include play-buttons.html post=p placement="hero" %}

@@ -13,8 +13,8 @@ links:
   - { platform: gamepix, url: "https://www.gamepix.com/play/number-sum" }
   - { platform: playgama, url: "https://playgama.com/game/number--sums?clid=p_a9f58a80-a7d9-448a-9f29-ea6c123ff83b" }
   - { platform: getjar, url: "https://getjar.com/games/brain-teasers/number-sums" }
-tags: ["📱Mobile", "🌐Web", "🧩Puzzle", "📐Math"]
-colors: ["danger", "primary", "info", "info"]
+tags: ["📱Mobile", "🌐Web", "🧩Puzzle", "📐Math", "🧠Logic"]
+colors: ["danger", "primary", "info", "info", "info"]
 comments: false
 ---
 

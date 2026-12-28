@@ -11,7 +11,7 @@ layout: default
       {% if post_tag_without_emoji == tag_without_emoji %}{% assign game_count = game_count | plus: 1 %}{% endif %}
     {% endfor %}
   {% endfor %}
-  <h1 class="page-title">Posts tagged: {{ page.tag }} <small class="game-count">{{ game_count }} {% if game_count == 1 %}game{% else %}games{% endif %}</small></h1>
+  <h1 class="page-title">Posts tagged: {% include tag-label.html tag=page.tag %} <small class="game-count">{{ game_count }} {% if game_count == 1 %}game{% else %}games{% endif %}</small></h1>
   
   <div class="row">
     {% for post in site.posts %}

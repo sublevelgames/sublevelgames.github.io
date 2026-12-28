@@ -16,8 +16,8 @@ links:
   - { platform: getjar, url: "https://getjar.com/games/puzzle/choo-choo-express" }
   - { platform: lagged, url: "https://lagged.com/en/g/choo-choo-express" }
   - { platform: jogos, url: "https://www.jogos.com/en/game/choo-choo-express/" }
-tags: ["📱Mobile", "🌐Web", "🧩Puzzle", "🗺️Pathfinding", "✏️Draw"]
-colors: ["danger", "primary", "info", "info", "info"]
+tags: ["📱Mobile", "🌐Web", "🧩Puzzle", "🗺️Pathfinding", "✏️Draw", "☕Cozy"]
+colors: ["danger", "primary", "info", "info", "info", "info"]
 comments: false
 ---
 

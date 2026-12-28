@@ -1,0 +1,4 @@
+{% comment %}
+  태그 이름. 사용: include tag-label.html tag=tag
+  - _data/tag_icons.yml에 있는 태그는 이모지 대신 SVG 아이콘을, 없으면 태그 문자열을 그대로 표시한다.
+{% endcomment %}{% assign tl_text = include.tag | slice: 1, include.tag.size %}{% assign tl_key = tl_text | slugify %}{% assign tl_icon = site.data.tag_icons[tl_key] %}{% if tl_icon %}<img class="t-icon" src="{{ '/images/icons/' | append: tl_icon | append: '.svg' | relative_url }}" alt="" aria-hidden="true">{{ tl_text }}{% else %}{{ include.tag }}{% endif %}

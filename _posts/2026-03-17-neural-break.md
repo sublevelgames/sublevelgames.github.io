@@ -9,8 +9,9 @@ links:
   - { platform: playgama, url: "https://playgama.com/game/neural-break?clid=p_a9f58a80-a7d9-448a-9f29-ea6c123ff83b" }
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.neuralbreak" }
   - { platform: toss, url: "https://minion.toss.im/pRoaMYlx" }
-tags: ["📱Mobile", "🌐Web", "🧩Puzzle"]
-colors: ["danger", "primary", "info"]
+  - { platform: getjar, url: "https://getjar.com/games/puzzle/neural-break" }
+tags: ["📱Mobile", "🌐Web", "🧩Puzzle", "👓3D"]
+colors: ["danger", "primary", "info", "info"]
 comments: false
 ---
 

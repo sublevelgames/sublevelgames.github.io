@@ -63,6 +63,8 @@ Every vehicle has an arrow on its roof...
 | `screenshots` | | 상세 페이지 가로 스크롤 갤러리. 세로 스크린샷 3~6장 권장 |
 | `trailer` | | YouTube 영상 ID(주소의 `v=` 뒤 값). 상세 페이지 상단에 임베드됩니다. |
 
+> 이모지 대신 직접 만든 아이콘을 쓰는 태그도 있습니다(예: 3D). `images/icons/`에 SVG를 넣고 `_data/tag_icons.yml`에 `슬러그: 파일이름`을 적으면 됩니다. 포스트의 `tags`에는 `👓3D`처럼 이모지 문자열을 그대로 씁니다.
+
 > 예전에 쓰던 `platform: [...]` 배열은 더 이상 쓰지 않습니다. 플랫폼 배지, 플랫폼 페이지, 개수 집계는 모두 `links`에서 만들어집니다.
 
 ## 4. 플레이 버튼 (`links`)

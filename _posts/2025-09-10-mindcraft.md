@@ -8,8 +8,8 @@ excerpt: Do you like Bloxorz? We have more gimmicks and blocks.
 links:
   - { platform: steam, url: "https://store.steampowered.com/app/3974510/Mindcraft/" }
   - { platform: itchio, url: "https://sublevelgames.itch.io/mindcraft-demo", note: Demo }
-tags: ["🦾Steam", "🌐Web", "🧩Puzzle", "🙃Rotate"]
-colors: ["success", "primary", "info", "info"]
+tags: ["🦾Steam", "🌐Web", "🧩Puzzle", "🙃Rotate", "👓3D"]
+colors: ["success", "primary", "info", "info", "info"]
 comments: false
 ---
 

@@ -8,8 +8,8 @@ links:
   - { platform: itchio, url: "https://sublevelgames.itch.io/sokomatch" }
   - { platform: gamepix, url: "https://www.gamepix.com/play/sokomatch" }
   - { platform: gamemonetize, url: "https://html5.gamemonetize.co/r4in7whqj17v1j0om49i6os2p2dng6z7/" }
-tags: ["🌐Web", "🧩Puzzle", "📦Sokoban", "🍭Match-3"]
-colors: ["primary", "info", "info", "info"]
+tags: ["🌐Web", "🧩Puzzle", "📦Sokoban", "🍭Match-3", "👓3D"]
+colors: ["primary", "info", "info", "info", "info"]
 comments: false
 ---
 

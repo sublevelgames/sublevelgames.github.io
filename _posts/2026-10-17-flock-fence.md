@@ -10,8 +10,8 @@ links:
   - { platform: playgama, url: "https://playgama.com/game/flock-fence?clid=p_a9f58a80-a7d9-448a-9f29-ea6c123ff83b" }
   - { platform: getjar, url: "https://getjar.com/games/puzzle/flock-fence" }
   - { platform: jogos, url: "https://www.jogos.com/en/game/flock-fence/" }
-tags: ["📱Mobile", "🌐Web", "🧩Puzzle", "🖇️Connect"]
-colors: ["danger", "primary", "info", "info"]
+tags: ["📱Mobile", "🌐Web", "🧩Puzzle", "🖇️Connect", "🧠Logic", "☕Cozy"]
+colors: ["danger", "primary", "info", "info", "info", "info"]
 comments: false
 ---
 

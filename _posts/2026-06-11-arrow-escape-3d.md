@@ -10,8 +10,8 @@ links:
   - { platform: playgama, url: "https://playgama.com/game/arrow-escape-3d?clid=p_a9f58a80-a7d9-448a-9f29-ea6c123ff83b" }
   - { platform: y8, url: "https://www.y8.com/games/arrow_escape_3d" }
   - { platform: getjar, url: "https://getjar.com/games/puzzle/arrow-escape-3d" }
-tags: ["📱Mobile", "🌐Web", "🧩Puzzle", "♟️Strategy"]
-colors: ["danger", "primary", "info", "info"]
+tags: ["📱Mobile", "🌐Web", "🧩Puzzle", "♟️Strategy", "👓3D"]
+colors: ["danger", "primary", "info", "info", "info"]
 comments: false
 ---
 

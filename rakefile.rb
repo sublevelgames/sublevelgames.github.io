@@ -10,7 +10,7 @@ task :generate_tags do
   # Get all tags from posts
   all_tags = []
   Dir.glob('_posts/*').each do |post_file|
-    front_matter = File.read(post_file).split('---')[1]
+    front_matter = File.read(post_file, encoding: 'UTF-8').split(/^---\s*$/)[1]
     if front_matter
       yaml = YAML.safe_load(front_matter)
       if yaml['tags']
@@ -51,7 +51,7 @@ task :generate_platforms do
   # Get all platforms from posts
   all_platforms = []
   Dir.glob('_posts/*').each do |post_file|
-    front_matter = File.read(post_file).split('---')[1]
+    front_matter = File.read(post_file, encoding: 'UTF-8').split(/^---\s*$/)[1]
     if front_matter
       yaml = YAML.safe_load(front_matter)
       if yaml['platform']

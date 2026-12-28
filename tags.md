@@ -50,7 +50,7 @@ permalink: /tags/
     
     {% if count == current_count %}
       <a href="{{ site.baseurl }}/tags/{{ tag_slug }}/" class="tag-card">
-        <div class="tag-name {{ tag_slug }}-tag">{{ tag }}</div>
+        <div class="tag-name {{ tag_slug }}-tag">{% include tag-label.html tag=tag %}</div>
         <div class="tag-count">{{ count }}</div>
       </a>
     {% endif %}

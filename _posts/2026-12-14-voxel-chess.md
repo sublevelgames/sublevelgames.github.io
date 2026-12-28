@@ -7,8 +7,8 @@ excerpt: A medieval chess roguelike where your army grows.
 pitch: Lead a voxel army across a 3D medieval world, merge your soldiers and beat rival lords on the chessboard.
 links:
   - { platform: opengame, url: "https://opengame.io/g/n42q6ce9rb" }
-tags: ["🌐Web", "⏱️Jam", "♟️Strategy", "🏁Chess", "🎲Roguelike"]
-colors: ["primary", "warning", "info", "info", "info"]
+tags: ["🌐Web", "⏱️Jam", "♟️Strategy", "🏁Chess", "🎲Roguelike", "👓3D"]
+colors: ["primary", "warning", "info", "info", "info", "info"]
 comments: false
 featured: 1
 screenshots: [/images/voxel-chess-1.webp, /images/voxel-chess-2.webp, /images/voxel-chess-3.webp, /images/voxel-chess-4.webp]

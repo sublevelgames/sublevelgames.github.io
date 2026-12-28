@@ -11,8 +11,9 @@ links:
   - { platform: gamemonetize, url: "https://html5.gamemonetize.co/xsocq2kafpyvurms2y1w7o3g3urm948t/" }
   - { platform: playgama, url: "https://playgama.com/game/logic-islands?clid=p_a9f58a80-a7d9-448a-9f29-ea6c123ff83b" }
   - { platform: y8, url: "https://www.y8.com/games/logic_islands" }
-tags: ["🌐Web", "🧩Puzzle", "🖇️Connect", "🏝️Nurikabe"]
-colors: ["primary", "info", "info", "info"]
+  - { platform: getjar, url: "https://getjar.com/games/puzzle/logic-islands" }
+tags: ["📱Mobile", "🌐Web", "🧩Puzzle", "🖇️Connect", "🏝️Nurikabe", "🧠Logic"]
+colors: ["danger", "primary", "info", "info", "info", "info"]
 comments: false
 screenshots: [/images/logic-islands-1.webp, /images/logic-islands-2.webp, /images/logic-islands-3.webp, /images/logic-islands-4.webp, /images/logic-islands-5.webp]
 ---

@@ -7,8 +7,8 @@ excerpt: Turn-based tactics about a general on the run under half a torn flag.
 pitch: A general refused to burn the hill villages. Lead five units on the run, and live with every choice you make.
 links:
   - { platform: itchio, url: "https://sublevelgames.itch.io/half-a-flag-demo", note: Demo }
-tags: ["📱Mobile", "🌐Web", "♟️Strategy", "⚔️Battle"]
-colors: ["danger", "primary", "info", "info"]
+tags: ["📱Mobile", "🌐Web", "♟️Strategy", "⚔️Battle", "👓3D"]
+colors: ["danger", "primary", "info", "info", "info"]
 comments: false
 screenshots: [/images/half-a-flag-1.webp, /images/half-a-flag-2.webp, /images/half-a-flag-3.webp, /images/half-a-flag-4.webp, /images/half-a-flag-5.webp]
 ---
