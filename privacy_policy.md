@@ -21,6 +21,8 @@ Some of our games have leaderboards. Where a game does, the **nickname and count
 
 Some of our games also let you write posts, comments, or chat messages, or share game records. **What you write is shown publicly to other players together with your nickname, country flag, and rank or best record.** We store it to operate the feature and to review reports. You can delete your own posts, comments, and chat messages in the game, and you can ask us to delete all of them as described below.
 
+In some games, chat messages are **translated automatically by an AI service** so that players who use other languages can read them. Only the text of the message is sent for translation, not your nickname or identifier. The translation is stored with the original message and deleted together with it. Automatic translations may contain mistakes.
+
 ## Third-Party Service Providers
 
 We may use third-party service providers for the following purposes:
@@ -36,7 +38,7 @@ These third parties may have access to your personal information but only to per
 - **Firebase (Authentication, Cloud Firestore)** — anonymous sign-in, cloud saves, and leaderboards. [Privacy and security in Firebase](https://firebase.google.com/support/privacy)
 - **Firebase Analytics (Google Analytics)** (some Android apps) — measures installs, app use, and advertising performance. Collects an app-instance identifier, the advertising identifier where available, device information, approximate location derived from the IP address, and app events. We do not send your nickname, email address, or in-game ID to it. [Privacy and security in Firebase](https://firebase.google.com/support/privacy)
 - **Firebase Cloud Messaging** (some Android apps) — delivers notifications. If you turn notifications on, we store a notification token for your device so we can tell you, for example, that an opponent has moved. You can turn notifications off in the game or in your device settings. [Privacy and security in Firebase](https://firebase.google.com/support/privacy)
-- **Cloudflare** — runs our servers for live matches, chat, notifications, and purchase verification. It processes your IP address to connect you, along with your nickname, moves, and chat messages. [Privacy policy](https://www.cloudflare.com/privacypolicy/)
+- **Cloudflare** — runs our servers for live matches, chat, notifications, and purchase verification. It processes your IP address to connect you, along with your nickname, moves, and chat messages. In games with chat translation, its AI service (Workers AI) also translates the text of chat messages. [Privacy policy](https://www.cloudflare.com/privacypolicy/)
 - **Google Sign-In** (optional, Android apps only) — lets you link a Google account so your progress follows you to a new device. We receive your Google account's email address and a sign-in identifier through Firebase Authentication; we do not use them for anything else. You can log out of it in the game at any time, and request deletion of the account from inside the game or on our [Contact page](/contact/).
 - **Google Play Billing** — in-app purchases. Payment details are handled by Google and never reach our servers. [Privacy policy](https://policies.google.com/privacy)
 
@@ -83,4 +85,4 @@ If you have any questions or concerns about this Privacy Policy or our practices
 
 ---
 
-*Last updated: December 26, 2026*
+*Last updated: December 29, 2026*
