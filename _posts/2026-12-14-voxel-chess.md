@@ -6,6 +6,7 @@ image: /images/voxel-chess.webp
 excerpt: A medieval chess roguelike where your army grows.
 pitch: Lead a voxel army across a 3D medieval world, merge your soldiers and beat rival lords on the chessboard.
 links:
+  - { platform: playgama, url: "https://playgama.com/game/voxel-chess" }
   - { platform: opengame, url: "https://opengame.io/g/n42q6ce9rb" }
 tags: ["🌐Web", "⏱️Jam", "♟️Strategy", "🏁Chess", "🎲Roguelike", "👓3D"]
 colors: ["primary", "warning", "info", "info", "info", "info"]
@@ -24,6 +25,12 @@ Walk your king one square at a time across grassland, desert and snowfield. Take
 Win a battle in one of three ways: capture the enemy king, wipe out the rest of their army, or march your own king to the far rank.
 
 Coins you earn in a run buy cards and are gone when the run ends. Silver carries over and builds up your castle with permanent upgrades, so every new march starts a little stronger.
+
+### THREE MODES
+
+- **March**: cross the three lands, grow your castle between runs and win the final battle
+- **Endless Battle**: draft an army one card at a time and see how many battles you can win before losing three
+- **Mini Chess**: play by normal chess rules on 15 small, unusual boards that open up as you conquer lands
 
 ### FEATURES
 
