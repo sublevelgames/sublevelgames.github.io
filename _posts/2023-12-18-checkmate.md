@@ -16,6 +16,7 @@ links:
   - { platform: playgama, url: "https://playgama.com/game/checkmate?clid=p_a9f58a80-a7d9-448a-9f29-ea6c123ff83b" }
   - { platform: y8, url: "https://www.y8.com/games/checkmate" }
   - { platform: getjar, url: "https://getjar.com/games/strategy/checkmate" }
+  - { platform: jogos, url: "https://www.jogos.com/en/game/checkmate/" }
 tags: ["📱Mobile", "🌐Web", "🧩Puzzle", "🏁Chess"]
 colors: ["danger", "primary", "info", "info"]
 comments: false
