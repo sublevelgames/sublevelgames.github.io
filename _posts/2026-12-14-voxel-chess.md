@@ -8,8 +8,8 @@ pitch: Lead a voxel army across a 3D medieval world, merge your soldiers and bea
 links:
   - { platform: playgama, url: "https://playgama.com/game/voxel-chess" }
   - { platform: opengame, url: "https://opengame.io/g/n42q6ce9rb" }
-tags: ["🌐Web", "⏱️Jam", "♟️Strategy", "🏁Chess", "🎲Roguelike", "👓3D"]
-colors: ["primary", "warning", "info", "info", "info", "info"]
+tags: ["📱Mobile", "🌐Web", "⏱️Jam", "♟️Strategy", "🏁Chess", "🎲Roguelike", "👓3D"]
+colors: ["danger", "primary", "warning", "info", "info", "info", "info"]
 comments: false
 featured: 1
 screenshots: [/images/voxel-chess-1.webp, /images/voxel-chess-2.webp, /images/voxel-chess-3.webp, /images/voxel-chess-4.webp]
@@ -40,4 +40,4 @@ Coins you earn in a run buy cards and are gone when the run ends. Silver carries
 - Permanent castle upgrades between runs
 - Recommended formations and auto battle for quick sessions
 - Mouse controls: drag to rotate the camera, scroll to zoom
-- Made for desktop browsers (OpenGame Jam #1)
+- Made for OpenGame Jam #1
