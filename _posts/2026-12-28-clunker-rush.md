@@ -6,6 +6,7 @@ image: /images/clunker-rush.webp
 excerpt: A 3D arcade racer where you build your car during the race.
 pitch: Start with four wheels and a bare frame. Grab parts, drift, and wreck your rivals on the way to the finish.
 links:
+  - { platform: playgama, url: "https://playgama.com/game/clunker-rush" }
   - { platform: getjar, url: "https://getjar.com/games/arcade/clunker-rush" }
 tags: ["📱Mobile", "🌐Web", "🏎️Racing", "🕹️Arcade", "👓3D"]
 colors: ["danger", "primary", "info", "info", "info"]
