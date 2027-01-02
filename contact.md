@@ -121,7 +121,8 @@ We process requests within **7 business days** and confirm by email.
 | Chat messages, and the reports you made | Server | **Deleted**. Otherwise only the latest 100 messages are kept, for up to 30 days. A message that was reported is kept for up to 30 days for review; on request it is **deleted** |
 | A block on writing in chat, if you broke the chat rules | Server | Kept until the block ends, with your anonymous identifier only |
 | Sign-in identifier (anonymous, and the linked Google account if any) | Authentication | **Deleted** |
-| Purchase receipts | Google Play | Retained by Google — see Google's policy. Our servers do not store them |
+| Purchase record (product, order number, time, price shown, app version) | Server | **Deleted** |
+| Purchase receipts | Google Play | Retained by Google — see Google's policy |
 | Total number of players | Server statistics | Kept — this is a count with no link to you |
 | Advertising and analytics events (AdMob, GameAnalytics, Firebase Analytics) | Third-party services | Not linked to your nickname. Reset or delete your Android advertising ID in **Settings → Privacy → Ads** to stop further association. |
 
@@ -137,7 +138,8 @@ Deleting data on our servers does not remove the game's local save on your devic
 
 영업일 기준 **7일 안에** 처리하고 메일로 알려 드립니다.
 
-- **지워지는 것**: 클라우드 세이브(진행·영웅·펫·유물·재화·이름·국기), 랭킹 기록(최고 층·이번 주 상승·던전·주간 도전 던전), 결투장 기록(점수·승패·팀·펫), 접속 기록, 채팅 글과 내가 한 신고, 로그인 계정(익명 + 연결한 구글 계정)
+- **지워지는 것**: 클라우드 세이브(진행·영웅·펫·유물·재화·이름·국기), 랭킹 기록(최고 층·이번 주 상승·던전·주간 도전 던전), 결투장 기록(점수·승패·팀·펫), 접속 기록, 구매 기록(상품·주문 번호·산 시각·보인 가격·앱 버전), 채팅 글과 내가 한 신고, 로그인 계정(익명 + 연결한 구글 계정)
+- **남는 것**: Google Play 의 결제 영수증은 구글이 보관합니다.
 - **채팅 글**: 요청하지 않아도 최근 100개만, 길어야 30일 동안 보관합니다. 신고된 글은 확인을 위해 최대 30일 보관하며, 요청하면 함께 지웁니다. 내 글은 채팅에서 글을 눌러 직접 지울 수도 있습니다.
 - **남는 것**: 결제 영수증은 구글이 보관하며 당사 서버에는 저장하지 않습니다. 채팅 규칙을 어겨 쓰기가 막힌 경우, 그 기간이 끝날 때까지 막은 기록이 익명 식별자로만 남습니다. 전체 유저 수처럼 사람을 알아볼 수 없는 집계도 남습니다.
 - 기기에 남은 진행은 앱을 지우면 없어집니다. 구글 계정을 연결했다면 **설정 → 로그아웃**으로도 지울 수 있습니다.
