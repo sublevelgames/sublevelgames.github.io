@@ -7,6 +7,7 @@ excerpt: A cozy 3D rolling-block puzzle set in a toy house.
 pitch: Two cube pals are stuck together. Roll them across the toy house and catch their ride.
 links:
   - { platform: googleplay, url: "https://play.google.com/store/apps/details?id=com.sublevelgames.tumblemates" }
+  - { platform: playgama, url: "https://playgama.com/game/tumblemates" }
   - { platform: getjar, url: "https://getjar.com/games/puzzle/tumblemates" }
 tags: ["📱Mobile", "🌐Web", "🧩Puzzle", "🙃Rotate", "👓3D", "☕Cozy"]
 colors: ["danger", "primary", "info", "info", "info", "info"]
